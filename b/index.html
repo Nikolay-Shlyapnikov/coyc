@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>СОУС · проверенная автомойка и детейлинг рядом</title>
+<meta name="description" content="Подберём проверенную автомойку или детейлинг рядом с домом или работой. Цена до начала работ, гарантия, кешбэк до 3 000 ₽ в месяц.">
+<meta property="og:title" content="СОУС · проверенная автомойка и детейлинг рядом">
+<meta property="og:description" content="Цена до начала работ, гарантия и защита в спорах.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#101113">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#101113;--s1:#17181b;--s2:#1f2024;--s3:#2a2b30;
+  --text:#f4f4f5;--text-2:#c4c5ca;--text-3:#8b8d94;
+  --y:#ffd21f;--y-h:#ffdc4d;--y-ink:#141414;--ok:#4ade80;
+  --r:20px;--rc:12px;--ease:cubic-bezier(.2,0,0,1);
+  --display:"Unbounded","Inter",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.55 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{margin:0;font-family:var(--display);font-weight:700;letter-spacing:-.01em;line-height:1.08;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.ico{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.num{font-variant-numeric:tabular-nums}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:var(--rc);font:600 16px/1.2 "Inter",sans-serif;text-align:center;border:0;cursor:pointer;transition:background .2s var(--ease),transform .12s var(--ease),box-shadow .2s;color:var(--text)}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible{outline:none;box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--y)}
+.btn.y{background:var(--y);color:var(--y-ink)}
+.btn.y:hover{background:var(--y-h)}
+.btn.line{background:transparent;box-shadow:inset 0 0 0 1.5px var(--s3)}
+.btn.line:hover{box-shadow:inset 0 0 0 1.5px var(--text-3);background:var(--s1)}
+.btn.dark{background:var(--y-ink);color:#fff}
+.btn.dark:hover{background:#2a2a2a}
+.btn .ico{width:20px;height:20px}
+.btn.sm{min-height:44px;padding:0 18px;font-size:15px}
+
+.top{position:sticky;top:0;z-index:20;background:rgba(16,17,19,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.05)}
+.top-in{display:flex;align-items:center;gap:20px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font:700 19px/1 var(--display);letter-spacing:.02em}
+.logo img{width:32px;height:32px}
+.nav{display:flex;gap:2px;margin-left:auto}
+.nav a{padding:10px 14px;border-radius:10px;font-size:15px;color:var(--text-2)}
+.nav a:hover{background:var(--s1);color:#fff}
+
+section{padding:96px 0}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--y);margin-bottom:18px}
+.kicker::before{content:"";width:22px;height:3px;background:var(--y);border-radius:2px}
+h2{font-size:clamp(28px,3.4vw,46px)}
+.lead{font-size:19px;color:var(--text-2);max-width:640px;margin-top:20px}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:44px}
+.sec-head .lead{margin-top:16px}
+
+/* hero */
+.hero{padding:56px 0 40px}
+.hero-box{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:24px}
+.hero-main{padding:56px 48px;border-radius:28px;background:var(--s1);position:relative;overflow:hidden}
+.hero-main::after{content:"";position:absolute;right:-60px;bottom:-60px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(255,210,31,.16),transparent 70%)}
+.hero h1{font-size:clamp(34px,4.6vw,62px);line-height:1.04}
+.hero h1 em{font-style:normal;color:var(--y)}
+.hero .lead{font-size:19px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px;position:relative;z-index:1}
+.hero-side{display:grid;grid-template-rows:1fr auto;gap:24px}
+.ycard{border-radius:28px;background:var(--y);color:var(--y-ink);padding:32px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;min-height:300px}
+.ycard::before{content:"";position:absolute;inset:auto -20% -30px -20%;height:56px;background:repeating-linear-gradient(-45deg,var(--y-ink) 0 18px,transparent 18px 36px);opacity:.9;transform:rotate(-4deg)}
+.ycard .big{font:700 clamp(44px,5vw,72px)/.95 var(--display);letter-spacing:-.02em}
+.ycard p{font-weight:600;font-size:17px;max-width:260px}
+.ycard .pre{display:block;font:600 18px/1.2 "Inter",sans-serif;margin:0 0 6px;opacity:.75}
+.ycard small{display:block;font-weight:500;opacity:.7;margin-top:6px;font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:12px 16px;border-radius:999px;background:var(--s1);font-size:15px;color:var(--text-2)}
+.chip .ico{color:var(--y);width:18px;height:18px}
+
+/* два способа */
+.ways{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.way{border-radius:var(--r);background:var(--s1);padding:36px;display:flex;flex-direction:column}
+.way .tagline{display:inline-flex;align-self:flex-start;padding:6px 12px;border-radius:999px;background:var(--s3);font-size:13px;font-weight:600;color:var(--text-2);margin-bottom:20px}
+.way.main .tagline{background:var(--y);color:var(--y-ink)}
+.way h3{font-size:26px}
+.way > p{color:var(--text-2);margin-top:14px}
+.steps{list-style:none;padding:0;margin:28px 0 32px;display:grid;gap:4px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:center;padding:12px 0;border-top:1px solid rgba(255,255,255,.06);color:var(--text-2);font-size:16px}
+.steps li::before{content:counter(s);width:40px;height:40px;border-radius:12px;background:var(--s2);display:grid;place-items:center;font:700 15px var(--display);color:var(--y)}
+.way .btn{margin-top:auto;align-self:flex-start}
+
+/* bento безопасность */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.tile{border-radius:var(--r);background:var(--s1);padding:30px;display:flex;flex-direction:column;gap:14px;min-height:240px}
+.tile h3{font-size:22px;line-height:1.15}
+.tile p{color:var(--text-2);font-size:16px}
+.tile .ibox{width:52px;height:52px;border-radius:14px;background:var(--s2);display:grid;place-items:center;color:var(--y)}
+.c3{grid-column:span 3}.c2{grid-column:span 2}.c4{grid-column:span 4}.c6{grid-column:span 6}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:10px;background:var(--s2);font-size:14px}
+.badge .ico{color:var(--ok);width:16px;height:16px}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto}
+.vs div{padding:14px;border-radius:12px;background:var(--s2);font-size:14px;color:var(--text-3)}
+.vs b{display:block;font:700 22px/1.1 var(--display);color:var(--text);margin-top:6px}
+.vs .eq{grid-column:1/-1;display:flex;align-items:center;gap:8px;background:rgba(74,222,128,.1);color:var(--ok);font-weight:600}
+.tile.yel{background:var(--y);color:var(--y-ink)}
+.tile.yel p{color:rgba(20,20,20,.75)}
+.tile.yel .ibox{background:rgba(20,20,20,.1);color:var(--y-ink)}
+.tile .link{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.tile .link .ico{transition:transform .2s var(--ease)}
+.tile .link:hover .ico{transform:translateX(4px)}
+
+/* выгоды */
+.money{white-space:nowrap;font:700 clamp(30px,3vw,44px)/1 var(--display);letter-spacing:-.02em;color:var(--y)}
+.tile.yel .money{color:var(--y-ink)}
+.pins{position:relative;flex:1;min-height:140px;border-radius:14px;background:
+  linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px) 0 0/28px 28px,
+  linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px) 0 0/28px 28px,var(--s2);overflow:hidden}
+.pins span{position:absolute;padding:5px 10px;border-radius:999px;background:var(--y);color:var(--y-ink);font-size:13px;font-weight:600;white-space:nowrap}
+.pins b{position:absolute;padding:5px 10px;border-radius:8px;background:#fff;color:#111;font-size:12px}
+.opts3{display:flex;gap:8px;margin-top:auto}
+.opts3 span{flex:1;padding:14px 8px;border-radius:12px;background:var(--s2);text-align:center;font-size:13px;color:var(--text-3)}
+.opts3 span b{display:block;font:700 18px var(--display);color:var(--text);margin-bottom:2px}
+.opts3 span.on{background:rgba(255,210,31,.14);box-shadow:inset 0 0 0 1.5px var(--y)}
+
+/* закупки */
+.band{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:32px 36px;border-radius:var(--r);background:var(--s1)}
+.band .ibox{width:64px;height:64px;border-radius:16px;background:var(--y);color:var(--y-ink);display:grid;place-items:center}
+.band .ibox .ico{width:30px;height:30px}
+.band h3{font-size:22px}
+.band p{color:var(--text-2);margin-top:6px}
+
+/* FAQ */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.qa{border-top:1px solid rgba(255,255,255,.08)}
+.qa details{border-bottom:1px solid rgba(255,255,255,.08)}
+.qa summary{list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:22px 0;font-weight:600;font-size:18px;cursor:pointer;min-height:44px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary:focus-visible{outline:2px solid var(--y);outline-offset:4px;border-radius:4px}
+.qa summary .pl{width:36px;height:36px;border-radius:10px;background:var(--s1);display:grid;place-items:center;flex:none;transition:transform .25s var(--ease),background .2s}
+.qa details[open] .pl{transform:rotate(45deg);background:var(--y);color:var(--y-ink)}
+.qa details p{padding:0 52px 24px 0;color:var(--text-2)}
+
+/* финал */
+.final-box{border-radius:32px;background:var(--y);color:var(--y-ink);padding:72px 64px;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center;position:relative;overflow:hidden}
+.final-box h2{font-size:clamp(28px,3.4vw,48px)}
+.final-box .lead{color:rgba(20,20,20,.75)}
+.final-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.final-list li{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:14px;background:rgba(20,20,20,.08);font-weight:600}
+.final-list .ico{width:20px;height:20px}
+
+footer{padding:56px 0 40px;color:var(--text-3);font-size:14px}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+.f-grid h4{margin:0 0 14px;color:var(--text);font-size:15px;font-weight:600}
+.f-grid a{display:block;padding:4px 0;color:var(--text-2)}
+.f-grid a:hover{color:var(--y)}
+.f-org{margin-top:14px;max-width:340px}
+.f-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.06)}
+
+.mbar{display:none}
+
+@media (max-width:1024px){
+  .nav{display:none}
+  .hero-box,.ways,.faq,.final-box{grid-template-columns:1fr}
+  .ycard{min-height:220px}
+  .c3,.c2,.c4{grid-column:span 6}
+  .sec-head{display:block}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .f-grid > div:first-child{grid-column:1/-1}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  section{padding:64px 0}
+  .hero{padding:16px 0 24px}
+  .hero-main{padding:32px 22px;border-radius:22px}
+  .hero h1{font-size:30px}
+  .ycard{border-radius:22px;padding:24px}
+  .top .btn{display:none}
+  .actions .btn,.way .btn{width:100%}
+  .way,.tile{padding:24px}
+  .band{grid-template-columns:1fr;padding:24px;gap:18px}
+  .band .btn{width:100%}
+  .qa details p{padding-right:0}
+  .final-box{padding:40px 22px;border-radius:24px}
+  .f-grid{grid-template-columns:1fr}
+  .mbar{display:flex;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(16,17,19,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transform:translateY(110%);transition:transform .3s var(--ease)}
+  .mbar.show{transform:none}
+  .mbar .btn{flex:1;min-height:48px;padding:0 12px;font-size:15px}
+  .mbar .btn.line{flex:none;width:48px;padding:0}
+  footer{padding-bottom:96px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 10h8M8 13h5"/></symbol>
+  <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3z"/><path d="M9 8h6M9 12h6M9 16h4"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0L5 7zM19 7l-3 6a3 3 0 0 0 6 0l-3-6z"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v8h14v-8M12 8v12"/><path d="M12 8c-1.5-3-4.5-4-5.5-2.5S8 8 12 8zM12 8c1.5-3 4.5-4 5.5-2.5S16 8 12 8z"/></symbol>
+  <symbol id="i-coins" viewBox="0 0 24 24"><ellipse cx="9" cy="7" rx="6" ry="3"/><path d="M3 7v4c0 1.7 2.7 3 6 3s6-1.3 6-3V7"/><path d="M9 14v3c0 1.7 2.7 3 6 3s6-1.3 6-3v-4c0-1.7-2.7-3-6-3"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12L20 4l-4 16-4-7-8-1z"/><path d="M12 13l8-9"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3 3 0 0 1 0 6M18 14c2 .6 3 2.8 3 6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#top" aria-label="СОУС, наверх"><img src="../assets/logo-128.png" alt="" width="32" height="32">СОУС</a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="#how">Как это работает</a>
+      <a href="#safe">Гарантии</a>
+      <a href="#perks">Выгоды</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <a class="btn y sm" href="https://coyc.pro/orders" data-goal="cta_header_order">Подобрать исполнителя</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- 1. Первый экран -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-box">
+        <div class="hero-main">
+          <div class="kicker">Автомойка и детейлинг</div>
+          <h1>Найдём <em>проверенный</em> сервис рядом с вами</h1>
+          <p class="lead">Один звонок или сообщение, и мы подберём исполнителя у дома или работы. Цена фиксируется до начала работ, а если что-то пойдёт не так, разберёмся за вас.</p>
+          <div class="actions">
+            <a class="btn y" href="https://coyc.pro/orders" data-goal="cta_hero_order">Подобрать исполнителя<svg class="ico"><use href="#i-arrow"/></svg></a>
+            <a class="btn line" href="https://coyc.pro/contacts" data-goal="cta_hero_concierge"><svg class="ico"><use href="#i-chat"/></svg>Написать консьержу</a>
+          </div>
+        </div>
+        <div class="hero-side">
+          <div class="ycard">
+            <div><div class="big num"><small class="pre">до</small>3 000 ₽</div><p>кешбэк живыми деньгами каждый месяц<small>через СБП, за заказы на платформе</small></p></div>
+          </div>
+          <div class="chips">
+            <span class="chip"><svg class="ico"><use href="#i-shield"/></svg>Проверка по ФНС</span>
+            <span class="chip"><svg class="ico"><use href="#i-receipt"/></svg>Чек = калькуляция</span>
+            <span class="chip"><svg class="ico"><use href="#i-scale"/></svg>Защита в спорах</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Два способа -->
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="kicker">Как это работает</div><h2>Два способа получить услугу</h2></div>
+        <p class="lead">Доверьте подбор менеджеру или выберите исполнителя сами. В обоих случаях работают только проверенные сервисы.</p>
+      </div>
+      <div class="ways">
+        <article class="way main">
+          <span class="tagline">Проще всего</span>
+          <h3>Консьерж подберёт за вас</h3>
+          <p>Заявка в любой форме, дальше наша работа. Без звонков, уговоров и давления исполнителей.</p>
+          <ol class="steps">
+            <li>Пишете или звоните, как удобно</li>
+            <li>Менеджер вручную подбирает варианты по локации, времени и цене</li>
+            <li>Вы выбираете из готовых предложений</li>
+          </ol>
+          <a class="btn y" href="https://coyc.pro/contacts" data-goal="cta_concierge">Поручить подбор консьержу<svg class="ico"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="way">
+          <span class="tagline">Без агрегаторской комиссии</span>
+          <h3>Опубликуйте заявку сами</h3>
+          <p>Проверенные исполнители откликаются со своей ценой, а вы договариваетесь напрямую.</p>
+          <ol class="steps">
+            <li>Описываете задачу и удобное время</li>
+            <li>Получаете отклики с ценами</li>
+            <li>Выбираете лучшее предложение</li>
+          </ol>
+          <a class="btn line" href="https://coyc.pro/orders" data-goal="cta_direct_request">Опубликовать заявку<svg class="ico"><use href="#i-arrow"/></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Безопасность -->
+  <section id="safe">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="kicker">Гарантии</div><h2>Мы стоим между вами и сервисом, куда лучше не заезжать</h2></div>
+      </div>
+      <div class="bento">
+        <div class="tile c4">
+          <div class="ibox"><svg class="ico"><use href="#i-shield"/></svg></div>
+          <h3>Только проверенные, а не «красивые в соцсетях»</h3>
+          <p>Сверяем исполнителей с реестрами ФНС и профильными документами, проверяем по чёрным спискам сообщества, сертифицируем мастеров.</p>
+          <div class="badges">
+            <span class="badge"><svg class="ico"><use href="#i-check"/></svg>ЕГРЮЛ</span>
+            <span class="badge"><svg class="ico"><use href="#i-check"/></svg>Документы</span>
+            <span class="badge"><svg class="ico"><use href="#i-check"/></svg>Чёрные списки</span>
+            <span class="badge"><svg class="ico"><use href="#i-check"/></svg>Сертификаты мастеров</span>
+          </div>
+        </div>
+        <a class="tile c2 yel" href="https://coyc.pro/companies" data-goal="cta_verify">
+          <div class="ibox"><svg class="ico"><use href="#i-users"/></svg></div>
+          <h3>Метки проверки видны в профиле</h3>
+          <p>Посмотрите, кто уже прошёл проверку в вашем городе.</p>
+          <span class="link">Проверенные исполнители<svg class="ico"><use href="#i-arrow"/></svg></span>
+        </a>
+        <div class="tile c3">
+          <div class="ibox"><svg class="ico"><use href="#i-receipt"/></svg></div>
+          <h3>Чек совпадает с калькуляцией</h3>
+          <p>Цена фиксируется до начала работ. Спорные ситуации решаются по гарантийному регламенту.</p>
+          <div class="vs" aria-hidden="true">
+            <div>Калькуляция<b class="num">2 700 ₽</b></div>
+            <div>Чек<b class="num">2 700 ₽</b></div>
+            <div class="eq"><svg class="ico"><use href="#i-check"/></svg>Без доплат после работ</div>
+          </div>
+        </div>
+        <div class="tile c3">
+          <div class="ibox"><svg class="ico"><use href="#i-scale"/></svg></div>
+          <h3>Сообщество, которое не бросает своих</h3>
+          <p>Помогаем через переговоры, посредничество и в рамках закона. Берём юридические вопросы на себя, когда вам некогда или вас не слушают.</p>
+          <div class="badges"><span class="badge">При поддержке Всероссийской общественной организации развития сферы автоуслуг</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Выгоды -->
+  <section id="perks">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="kicker">Выгоды</div><h2>Экономия там, где вы реально бываете</h2></div>
+        <a class="btn y" href="https://coyc.pro/promos" data-goal="cta_promo_near">Показать акции рядом<svg class="ico"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="bento">
+        <div class="tile c3">
+          <h3>Акции рядом с домом и работой</h3>
+          <p>Промо привязаны к вашей геолокации. Без поездок на другой конец города.</p>
+          <div class="pins" aria-hidden="true">
+            <b style="left:14%;top:44%">Дом</b><b style="left:70%;top:58%">Работа</b>
+            <span style="left:4%;top:12%">−20% мойка</span>
+            <span style="left:44%;top:22%">Полировка −25%</span>
+            <span style="left:34%;top:72%">Химчистка −15%</span>
+          </div>
+        </div>
+        <div class="tile c3">
+          <h3>3–5 бонусов на выбор</h3>
+          <p>Не навязанный «подарок»: сами выбираете акцию, получаете QR-код и применяете.</p>
+          <div class="opts3" aria-hidden="true">
+            <span><b>−15%</b>химчистка</span>
+            <span class="on"><b>×2</b>мойка</span>
+            <span><b>−500 ₽</b>полировка</span>
+          </div>
+        </div>
+        <div class="tile c2">
+          <div class="ibox"><svg class="ico"><use href="#i-coins"/></svg></div>
+          <h3>Баллы с каждого заказа</h3>
+          <p>Платите ими за автоуслуги, получайте скидку в рублях или берите автокосметику.</p>
+        </div>
+        <div class="tile c2">
+          <div class="money num">до 3 000 ₽</div>
+          <h3>Кешбэк в месяц</h3>
+          <p>Живыми деньгами через СБП.</p>
+        </div>
+        <div class="tile c2 yel">
+          <div class="ibox"><svg class="ico"><use href="#i-gift"/></svg></div>
+          <h3>Розыгрыш «Мойка на 3 года»</h3>
+          <p>Участвуете автоматически, когда регистрируетесь на платформе.</p>
+          <a class="link" href="https://coyc.pro/register" data-goal="cta_points">Зарегистрироваться<svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Закупки -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="band">
+        <div class="ibox"><svg class="ico"><use href="#i-cart"/></svg></div>
+        <div><h3>Коллективные закупки автохимии</h3><p>Оптовые цены на расходники от производителей и дистрибьюторов. Объединяйтесь с другими клиентами и покупайте дешевле.</p></div>
+        <a class="btn line" href="https://coyc.pro/suppliers" data-goal="cta_purchases">Смотреть каталог<svg class="ico"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. FAQ -->
+  <section id="faq">
+    <div class="wrap faq">
+      <div>
+        <div class="kicker">Вопросы</div>
+        <h2>Коротко о главном</h2>
+        <p class="lead">Не нашли ответ? Напишите консьержу, ответим в мессенджере или по телефону.</p>
+        <div class="actions"><a class="btn line" href="https://coyc.pro/contacts" data-goal="cta_faq_contact"><svg class="ico"><use href="#i-chat"/></svg>Задать вопрос</a></div>
+      </div>
+      <div class="qa">
+        <details open><summary>Чем консьерж отличается от заявки?<span class="pl"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Консьерж подбирает варианты вручную: вы описываете задачу, менеджер присылает готовые предложения. Заявку вы публикуете сами, и исполнители откликаются со своими ценами.</p></details>
+        <details><summary>Как вы проверяете исполнителей?<span class="pl"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Сверяем данные компании с реестрами ФНС, проверяем профильные документы и чёрные списки сообщества, сертифицируем мастеров. Результат проверки отмечен в профиле исполнителя.</p></details>
+        <details><summary>Что, если цена изменится или работа не устроит?<span class="pl"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Цена фиксируется до начала работ. Если возник спор, он решается по гарантийному регламенту. Мы ведём переговоры с исполнителем и при необходимости помогаем в рамках закона.</p></details>
+        <details><summary>Как получить кешбэк и бонусы?<span class="pl"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Заказывайте услуги через платформу: за заказы начисляются баллы и кешбэк до 3 000 ₽ в месяц через СБП. Бонус на выбор активируется QR-кодом у исполнителя.</p></details>
+        <details><summary>Зачем регистрироваться?<span class="pl"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Регистрация нужна, чтобы копить баллы, получать кешбэк и автоматически участвовать в розыгрыше «Мойка на 3 года».</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Финал -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="final-box">
+        <div>
+          <h2>Экосистема, которая соблюдает правила и не бросает тех, кто ей доверяет</h2>
+          <p class="lead">Зарегистрируйтесь, чтобы получить подбор, защиту и бонусы с первого заказа.</p>
+          <div class="actions"><a class="btn dark" href="https://coyc.pro/register" data-goal="cta_final_register">Получить подбор и защиту<svg class="ico"><use href="#i-arrow"/></svg></a></div>
+        </div>
+        <ul class="final-list">
+          <li><svg class="ico"><use href="#i-shield"/></svg>Снижение риска</li>
+          <li><svg class="ico"><use href="#i-receipt"/></svg>Контроль чека</li>
+          <li><svg class="ico"><use href="#i-clock"/></svg>Экономия времени и денег</li>
+          <li><svg class="ico"><use href="#i-scale"/></svg>Защита в спорах</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a class="logo" href="#top"><img src="../assets/logo-128.png" alt="" width="32" height="32">СОУС</a>
+        <p class="f-org">Система Объединений Услуг и Специалистов. При поддержке Всероссийской общественной организации развития сферы автоуслуг.</p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <a href="tel:+79995212251"><span class="num">+7 (999) 521-22-51</span></a>
+        <a href="mailto:myAutoClan@yandex.ru">myAutoClan@yandex.ru</a>
+        <a href="https://t.me/MasterSous" rel="noopener">Telegram</a>
+        <a href="https://m.vk.com/myautoclan" rel="noopener">ВКонтакте</a>
+      </div>
+      <div>
+        <h4>Документы</h4>
+        <a href="https://coyc.pro/terms">Пользовательское соглашение</a>
+        <a href="https://coyc.pro/privacy">Политика обработки персональных данных</a>
+        <a href="https://coyc.pro/contacts">Контакты и реквизиты</a>
+      </div>
+    </div>
+    <div class="f-bottom"><span>© СОУС, 2026</span><span>Демо-макет. Цены и цифры в иллюстрациях условные.</span></div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <a class="btn y" href="https://coyc.pro/orders" data-goal="cta_mobile_order">Подобрать исполнителя</a>
+  <a class="btn line" href="https://coyc.pro/contacts" data-goal="cta_mobile_contact" aria-label="Написать консьержу"><svg class="ico"><use href="#i-chat"/></svg></a>
+</div>
+
+<script>
+(function(){
+  var q=new URLSearchParams(location.search),utm=[];
+  q.forEach(function(v,k){if(/^utm_|^yclid$/.test(k))utm.push([k,v])});
+  if(utm.length)document.querySelectorAll('a[href^="https://coyc.pro"]').forEach(function(a){var u=new URL(a.href);utm.forEach(function(p){u.searchParams.set(p[0],p[1])});a.href=u.toString()});
+  document.addEventListener('click',function(e){var a=e.target.closest('[data-goal]');if(a&&window.ym&&window.YM_ID)ym(window.YM_ID,'reachGoal',a.dataset.goal)});
+  var bar=document.getElementById('mbar'),hero=document.querySelector('.hero');
+  if('IntersectionObserver' in window)new IntersectionObserver(function(en){bar.classList.toggle('show',!en[0].isIntersecting)}).observe(hero);
+})();
+</script>
+</body>
+</html>
