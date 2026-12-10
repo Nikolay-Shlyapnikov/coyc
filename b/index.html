@@ -160,6 +160,7 @@ footer{padding:56px 0 40px;color:var(--text-3);font-size:14px}
 .f-org{margin-top:14px;max-width:340px}
 .f-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.06)}
 
+.f-grid a.logo{display:flex;padding:0}.f-soc{display:flex;gap:8px;margin-top:18px}.f-soc a{display:grid;place-items:center;min-width:44px;height:44px;padding:0 10px;border-radius:12px;background:var(--s1);color:var(--text-2);font-weight:700;font-size:13px}.f-soc a:hover{background:var(--s2);color:var(--y)}.f-note{margin:0 0 6px;font-size:13px;color:var(--text-3)}.f-legal{margin:14px 0 0;line-height:1.6}.f-docs{display:flex;flex-wrap:wrap;gap:6px 20px}.f-docs a{display:inline;padding:0}.f-demo{margin:16px 0 0;font-size:12px;color:#6b6d74}
 .mbar{display:none}
 
 @media (max-width:1024px){
@@ -212,6 +213,10 @@ footer{padding:56px 0 40px;color:var(--text-3);font-size:14px}
   <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12L20 4l-4 16-4-7-8-1z"/><path d="M12 13l8-9"/></symbol>
   <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3 3 0 0 1 0 6M18 14c2 .6 3 2.8 3 6"/></symbol>
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="i-tg" viewBox="0 0 24 24"><path d="M21.2 4.6L2.4 10.8c-.6.2-.6 1.1.1 1.3l4.8 1.5 2 6.2c.1.5.8.6 1.1.2l2.8-3.4 5.5 4c.4.3 1 .1 1.1-.4L22.7 5.5c.1-.6-.5-1.1-1.1-.9z"/><path d="M7.3 13.6l9.3-6.2"/></symbol>
+  <symbol id="i-vk" viewBox="0 0 24 24"><path d="M3 7c.2 5.6 3.6 10 8.6 10h.6v-3.3c1.7.2 3 1.5 3.5 3.3H18c-.6-2.4-2.3-3.8-3.4-4.3 1.1-.6 2.6-2.1 3-4.7h-2.4c-.5 1.8-2 3.4-3 3.5V7H9.8v6.1C8.3 12.7 6.4 11 6.3 7H3z"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
 </svg>
 
 <header class="top">
@@ -396,16 +401,16 @@ footer{padding:56px 0 40px;color:var(--text-3);font-size:14px}
     <div class="wrap faq">
       <div>
         <div class="kicker">Вопросы</div>
-        <h2>Коротко о главном</h2>
-        <p class="lead">Не нашли ответ? Напишите консьержу, ответим в мессенджере или по телефону.</p>
-        <div class="actions"><a class="btn line" href="https://coyc.pro/contacts" data-goal="cta_faq_contact"><svg class="ico"><use href="#i-chat"/></svg>Задать вопрос</a></div>
+        <h2>Регламенты, правила и процедуры сообщества</h2>
+        <p class="lead">Не нашли необходимую информацию? Направьте запрос на myAutoClan@yandex.ru или через форму обратной связи.</p>
+        <div class="actions"><a class="btn line" href="https://coyc.pro/contacts" data-goal="cta_faq_contact"><svg class="ico"><use href="#i-chat"/></svg>Напишите нам</a></div>
       </div>
       <div class="qa">
-        <details open><summary>Чем консьерж отличается от заявки?<span class="pl"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Консьерж подбирает варианты вручную: вы описываете задачу, менеджер присылает готовые предложения. Заявку вы публикуете сами, и исполнители откликаются со своими ценами.</p></details>
-        <details><summary>Как вы проверяете исполнителей?<span class="pl"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Сверяем данные компании с реестрами ФНС, проверяем профильные документы и чёрные списки сообщества, сертифицируем мастеров. Результат проверки отмечен в профиле исполнителя.</p></details>
-        <details><summary>Что, если цена изменится или работа не устроит?<span class="pl"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Цена фиксируется до начала работ. Если возник спор, он решается по гарантийному регламенту. Мы ведём переговоры с исполнителем и при необходимости помогаем в рамках закона.</p></details>
-        <details><summary>Как получить кешбэк и бонусы?<span class="pl"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Заказывайте услуги через платформу: за заказы начисляются баллы и кешбэк до 3 000 ₽ в месяц через СБП. Бонус на выбор активируется QR-кодом у исполнителя.</p></details>
-        <details><summary>Зачем регистрироваться?<span class="pl"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Регистрация нужна, чтобы копить баллы, получать кешбэк и автоматически участвовать в розыгрыше «Мойка на 3 года».</p></details>
+        <details open><summary>Как проходит верификация участников?<span class="pl"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Верификация проводится в два этапа. На первом платформа автоматически сверяет ИНН/ОГРН компании или ИП с реестрами ФНС, подтверждая действующий статус юридического лица. На втором этапе специалист службы модерации проверяет загруженные документы — выписки, лицензии, правоустанавливающие бумаги — и сопоставляет их с публичной информацией. Средний срок — один рабочий день, по итогу резидент получает подтверждённый статус в профиле.</p></details>
+        <details><summary>Какие гарантии качества услуг предоставляет платформа?<span class="pl"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Все резиденты принимают на себя обязательства по SOUS Detailing Standard и единому отраслевому кодексу делового оборота. В случае потребительского спора клиент оформляет претензию через платформу, после чего служба модерации организует внутреннее разбирательство с привлечением независимых экспертов. Подтверждённое нарушение влечёт санкции — от предупреждения до исключения из числа резидентов с занесением в отраслевой реестр.</p></details>
+        <details><summary>Какие критерии сертификации мастеров?<span class="pl"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Сертификационные программы предполагают очное и дистанционное обучение с аккредитованными преподавателями, итоговый теоретический экзамен и практическую работу под наблюдением комиссии. Критерии оценки согласованы с Профессиональным Сообществом и соответствуют международным стандартам IDA. Сертификат действителен 1 год, по истечении этого срока требуется повторная аттестация для поддержания квалификации.</p></details>
+        <details><summary>Как устроена система коллективных закупок?<span class="pl"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Поставщик публикует предложение с минимальным порогом набора — например, 500 литров профессиональной химии для керамики. Резиденты заявляют свой объём в течение регламентного срока. При достижении порога сделка автоматически переходит в стадию согласования документов и эскроу-оплаты напрямую с продавцом. Система контролирует сроки отгрузки, качество поставляемого товара и корректность расчётов между сторонами.</p></details>
+        <details><summary>Как обеспечить безопасность данных?<span class="pl"><svg class="ico"><use href="#i-plus"/></svg></span></summary><p>Платформа соответствует требованиям 152-ФЗ «О персональных данных» и размещена на сертифицированных мощностях Yandex Cloud. Все финансовые операции проводятся через лицензированный платёжный шлюз «Точка банка» с соблюдением стандарта PCI DSS. Раздельная видимость данных между ролями реализована на уровне архитектуры: работодатели не видят других работодателей, специалисты — других специалистов того же уровня.</p></details>
       </div>
     </div>
   </section>
@@ -434,24 +439,39 @@ footer{padding:56px 0 40px;color:var(--text-3);font-size:14px}
   <div class="wrap">
     <div class="f-grid">
       <div>
-        <a class="logo" href="#top"><img src="../assets/logo-128.png" alt="" width="32" height="32">СОУС</a>
-        <p class="f-org">Система Объединений Услуг и Специалистов. При поддержке Всероссийской общественной организации развития сферы автоуслуг.</p>
+        <a class="logo" href="#top"><img src="../assets/logo-128.png" alt="" width="34" height="34"><span>СОУС</span></a>
+        <p class="f-org">ИП Рогоцкая Ирина Олеговна. Профессиональная платформа для индустрии автомоек, детейлинга и автосервисов в единой цифровой среде.</p>
+        <div class="f-soc">
+          <a href="tel:+79995212251" aria-label="Позвонить"><svg class="ico"><use href="#i-phone"/></svg></a>
+          <a href="https://t.me/MasterSous" rel="noopener" aria-label="Telegram"><svg class="ico"><use href="#i-tg"/></svg></a>
+          <a href="https://m.vk.com/myautoclan" rel="noopener" aria-label="ВКонтакте"><svg class="ico"><use href="#i-vk"/></svg></a>
+          <a href="https://max.ru/join/vSvBwBP3415mtjNlG7oCOBA2igH9IxzmaiD2mu2Xs3s" rel="noopener" aria-label="MAX">MAX</a>
+        </div>
       </div>
       <div>
-        <h4>Контакты</h4>
+        <h4>Платформа</h4>
+        <a href="https://coyc.pro/feed">Лента и Дайджест</a>
+        <a href="https://coyc.pro/vacancies">Вакансии и Резюме</a>
+        <a href="https://coyc.pro/gigs">Подработки</a>
+        <a href="https://coyc.pro/orders">Заказы клиентов</a>
+        <a href="https://coyc.pro/chats">Сообщество</a>
+        <a href="https://coyc.pro/promos">Кешбеки и Акции</a>
+        <a href="https://coyc.pro/training">Учебный центр</a>
+        <a href="https://coyc.pro/suppliers">Поставщики и Партнёры</a>
+      </div>
+      <div>
+        <h4>Контактная информация</h4>
         <a href="tel:+79995212251"><span class="num">+7 (999) 521-22-51</span></a>
+        <p class="f-note">поддержка резидентов</p>
         <a href="mailto:myAutoClan@yandex.ru">myAutoClan@yandex.ru</a>
-        <a href="https://t.me/MasterSous" rel="noopener">Telegram</a>
-        <a href="https://m.vk.com/myautoclan" rel="noopener">ВКонтакте</a>
-      </div>
-      <div>
-        <h4>Документы</h4>
-        <a href="https://coyc.pro/terms">Пользовательское соглашение</a>
-        <a href="https://coyc.pro/privacy">Политика обработки персональных данных</a>
-        <a href="https://coyc.pro/contacts">Контакты и реквизиты</a>
+        <p class="f-legal">ИП Рогоцкая Ирина Олеговна<br>ИНН: <span class="num">780707795104</span><br>ОГРНИП: <span class="num">326784700020015</span></p>
       </div>
     </div>
-    <div class="f-bottom"><span>© СОУС, 2026</span><span>Демо-макет. Цены и цифры в иллюстрациях условные.</span></div>
+    <div class="f-bottom">
+      <span>© 2026 СОУС — coyc.pro. Все права защищены.</span>
+      <span class="f-docs"><a href="https://coyc.pro/terms">Пользовательское соглашение</a><a href="https://coyc.pro/privacy">Политика обработки персональных данных</a><a href="https://coyc.pro/contacts">Контакты</a></span>
+    </div>
+    <p class="f-demo">Демо-макет. Названия, цены и цифры в иллюстрациях условные.</p>
   </div>
 </footer>
 
