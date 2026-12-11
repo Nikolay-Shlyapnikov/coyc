@@ -133,6 +133,13 @@ html[data-theme="light"] .art-light{display:block!important}
 .tab:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
 .tab[aria-selected="true"]{background:linear-gradient(135deg,rgba(255,112,51,.22) 0%,rgba(255,112,51,.08) 55%,rgba(255,112,51,.03) 100%) padding-box,linear-gradient(var(--surface),var(--surface)) padding-box,linear-gradient(180deg,rgba(255,112,51,.6),rgba(255,112,51,.22)) border-box;color:var(--text)}
 .tab[aria-selected="true"] .ti{color:var(--primary)}
+/* На компьютере роли полоской: иконка слева от подписи */
+@media (min-width:961px){
+  .tabs{gap:6px;padding:6px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
+  .tab{flex-direction:row;gap:8px;min-height:48px;padding:6px 14px;border-radius:11px;background:none;border-color:transparent}
+  .tab:hover{background:var(--fill)}
+  .tab .icon{width:20px;height:20px}
+}
 .panel{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;margin-top:28px}
 .panel[hidden]{display:none}
 .p-info h3{font:600 24px/1.2 var(--font);letter-spacing:-.02em}
