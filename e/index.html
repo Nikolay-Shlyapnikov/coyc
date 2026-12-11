@@ -110,11 +110,11 @@ section{padding:clamp(64px,8vw,104px) 0}
 
 /* ===== 2. Возможности по разделам ===== */
 .roles{border-top:1px solid var(--line)}
-.tabs{display:flex;gap:4px;padding:4px;border-radius:12px;background:var(--fill);overflow-x:auto;scrollbar-width:none}
-.tabs::-webkit-scrollbar{display:none}
-.tab{flex:1;min-height:44px;padding:0 16px;border-radius:9px;font-size:15px;font-weight:500;color:var(--text-2);white-space:nowrap;transition:background .15s var(--ease),color .15s var(--ease)}
-.tab:hover{color:var(--text)}
-.tab[aria-selected="true"]{background:var(--surface-2);color:var(--text);box-shadow:inset 0 0 0 1px var(--line-2),0 2px 8px rgba(0,0,0,.12)}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:6px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
+.tab{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:6px 14px;border-radius:11px;font-size:15px;font-weight:600;line-height:1.2;text-align:center;color:var(--text-2);transition:background .15s var(--ease),color .15s var(--ease)}
+.tab .icon{width:18px;height:18px}
+.tab:hover{color:var(--text);background:var(--fill)}
+.tab[aria-selected="true"]{background:linear-gradient(90deg,#ee5a20,#de1d1d);color:#fff;box-shadow:0 6px 18px rgba(222,29,29,.22)}
 .panel{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;margin-top:28px}
 .panel[hidden]{display:none}
 .p-info h3{font:600 24px/1.2 var(--font);letter-spacing:-.02em}
@@ -188,6 +188,7 @@ section{padding:clamp(64px,8vw,104px) 0}
   .hero-art{display:none}
   .r-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .panel,.why{grid-template-columns:minmax(0,1fr)}
+  .tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
   .perks{grid-template-columns:1fr 1fr}
   .head{display:block}
   .f-grid{grid-template-columns:1fr 1fr}
@@ -209,7 +210,6 @@ section{padding:clamp(64px,8vw,104px) 0}
   .r-tile .go{display:none}
   .tiles,.steps,.facts,.perks{grid-template-columns:minmax(0,1fr)}
   .tile.main{grid-column:auto}
-  .tab{flex:none}
   .end-acts .btn{flex:1 1 auto}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
@@ -327,10 +327,10 @@ section{padding:clamp(64px,8vw,104px) 0}
       </div>
 
       <div class="tabs" role="tablist" aria-label="Разделы для участников">
-        <button class="tab" role="tab" id="t-own" aria-controls="p-own" aria-selected="true">Автовладельцам</button>
-        <button class="tab" role="tab" id="t-biz" aria-controls="p-biz" aria-selected="false" tabindex="-1">Руководителям студий</button>
-        <button class="tab" role="tab" id="t-pro" aria-controls="p-pro" aria-selected="false" tabindex="-1">Специалистам</button>
-        <button class="tab" role="tab" id="t-sup" aria-controls="p-sup" aria-selected="false" tabindex="-1">Поставщикам</button>
+        <button class="tab" role="tab" id="t-own" aria-controls="p-own" aria-selected="true"><svg class="icon"><use href="#i-car"/></svg>Автовладельцам</button>
+        <button class="tab" role="tab" id="t-biz" aria-controls="p-biz" aria-selected="false" tabindex="-1"><svg class="icon"><use href="#i-store"/></svg>Руководителям студий</button>
+        <button class="tab" role="tab" id="t-pro" aria-controls="p-pro" aria-selected="false" tabindex="-1"><svg class="icon"><use href="#i-wrench"/></svg>Специалистам</button>
+        <button class="tab" role="tab" id="t-sup" aria-controls="p-sup" aria-selected="false" tabindex="-1"><svg class="icon"><use href="#i-box"/></svg>Поставщикам</button>
       </div>
 
       <div class="panel" role="tabpanel" id="p-own" aria-labelledby="t-own">
