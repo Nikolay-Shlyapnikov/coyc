@@ -122,7 +122,7 @@ section{padding:clamp(64px,8vw,104px) 0}
 
 /* ===== 2. Возможности по разделам ===== */
 .roles{scroll-margin-top:80px}
-.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:6px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
+.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding:6px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
 .tab{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:6px 14px;border-radius:11px;font-size:15px;font-weight:600;line-height:1.2;text-align:center;color:var(--text-2);transition:background .15s var(--ease),color .15s var(--ease)}
 .tab .icon{width:18px;height:18px}
 .tab:hover{color:var(--text);background:var(--fill)}
@@ -152,26 +152,68 @@ section{padding:clamp(64px,8vw,104px) 0}
 .step h3{margin:16px 0 6px;font-size:17px;font-weight:600}
 .step p{font-size:15px;color:var(--text-2)}
 
-/* ===== 4. Почему СОУС ===== */
-.why{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:32px 64px;align-items:start}
-.why-text{margin-top:16px;color:var(--text-2);font-size:16px;max-width:440px}
-.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.fact{padding:22px}
-.fact .icon{width:22px;height:22px;color:var(--primary)}
-.fact b{display:block;margin:12px 0 4px;font-size:16px;font-weight:600}
-.fact p{font-size:14px;color:var(--text-2)}
+/* ===== Разделы по группам меню ===== */
+.groups{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.group{display:flex;flex-direction:column;padding:20px 16px 12px}
+.group h3{display:flex;align-items:center;gap:8px;margin:0 4px 10px;font-size:16px;font-weight:600}
+.group h3 .icon{color:var(--primary)}
+.group a{display:block;padding:8px 4px;border-top:1px solid var(--line)}
+.group a b{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:15px;font-weight:600}
+.group a b .icon{width:16px;height:16px;color:var(--text-3);transition:transform .15s var(--ease),color .15s var(--ease)}
+.group a:hover b{color:var(--primary)}
+.group a:hover b .icon{transform:translateX(3px);color:var(--primary)}
+.group a small{display:block;margin-top:2px;font-size:13px;line-height:1.4;color:var(--text-3)}
 
-/* ===== 5. Разделы ===== */
-.perks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.perk{display:flex;flex-direction:column;gap:6px;padding:22px;transition:background .16s var(--ease)}
-.perk:hover{background:linear-gradient(var(--surface-hover),var(--surface-hover)) padding-box,linear-gradient(180deg,var(--line-3),var(--line-2)) border-box}
-.perk>.icon{width:22px;height:22px;color:var(--primary);margin-bottom:6px}
-.perk b{font-size:16px;font-weight:600}
-.perk span{font-size:14px;color:var(--text-2);flex:1}
-.perk .go{flex:none;margin-top:10px;font-size:14px;color:var(--primary)}
-.perk:hover .go{gap:10px}
+/* ===== Доверие ===== */
+.trust{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center}
+.principles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.pr{padding:20px}
+.pr .icon{width:22px;height:22px;color:var(--primary)}
+.pr b{display:block;margin:10px 0 4px;font-size:16px;font-weight:600}
+.pr p{font-size:14px;color:var(--text-2)}
+.orgs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.org{display:flex;align-items:center;gap:12px;padding:14px 16px;font-size:14px;font-weight:500;line-height:1.35}
+.org img{width:36px;height:36px;flex:none}
+.manifest{margin-top:12px}
+.manifest summary{display:flex;align-items:center;justify-content:space-between;min-height:52px;padding:0 18px;font-weight:600;cursor:pointer;list-style:none}
+.manifest summary::-webkit-details-marker,.qa summary::-webkit-details-marker{display:none}
+.manifest summary .icon,.qa summary .icon{color:var(--text-3);transition:transform .15s var(--ease)}
+.manifest[open] summary .icon,.qa details[open] summary .icon{transform:rotate(180deg)}
+.m-body{display:grid;gap:10px;padding:0 18px 18px;font-size:15px;color:var(--text-2)}
+.trust-art{-webkit-mask-image:radial-gradient(75% 75% at 50% 50%,#000 50%,transparent 100%);mask-image:radial-gradient(75% 75% at 50% 50%,#000 50%,transparent 100%)}
+.trust-art img{display:block;width:100%;height:auto}
 
-/* ===== 6. Финальный блок ===== */
+/* ===== Отзывы ===== */
+.reviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.rev{display:flex;flex-direction:column;gap:16px;padding:24px}
+.rev .role{align-self:flex-start;padding:4px 10px;border-radius:999px;background:var(--fill);font-size:12px;font-weight:600;color:var(--primary)}
+.rev q{flex:1;font-size:15px;color:var(--text-2);quotes:"«" "»"}
+.who{display:flex;align-items:center;gap:12px}
+.who i{width:40px;height:40px;flex:none;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:14px;font-weight:700;color:#fff;background:var(--accent-fill)}
+.who b{display:block;font-size:15px}
+.who small{display:block;font-size:13px;color:var(--text-3)}
+
+/* ===== Вопросы ===== */
+.faq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start}
+.ask{margin-top:24px;padding:20px}
+.ask b{display:block;font-size:16px}
+.ask p{margin:4px 0 4px;font-size:14px;color:var(--text-2)}
+.ask .go{min-height:44px}
+.qa{display:grid;gap:8px}
+.qa .rest{display:grid;gap:8px}
+.qa .rest[hidden]{display:none}
+.qa details{border-radius:var(--r-card);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
+.qa summary{display:flex;align-items:center;gap:14px;min-height:56px;padding:12px 18px;font-size:16px;font-weight:600;cursor:pointer;list-style:none}
+.qa summary .icon{margin-left:auto}
+.qa .num{font-size:13px;font-weight:600;color:var(--primary);font-variant-numeric:tabular-nums}
+.qa details p{padding:0 18px 18px 50px;font-size:15px;color:var(--text-2)}
+.show-more{justify-self:start;margin-top:8px;min-height:44px}
+
+/* ===== Кнопка регистрации в роли ===== */
+.btn.reg{margin-top:22px;min-height:44px;box-shadow:inset 0 0 0 1px var(--line-2)}
+.btn.reg .icon{width:16px;height:16px;color:var(--primary)}
+
+/* ===== Финальный блок ===== */
 .end{padding:0 0 clamp(64px,8vw,104px)}
 .end-box{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:clamp(28px,4vw,48px);border-radius:18px;background:radial-gradient(70% 140% at 100% 0%,rgba(255,112,51,.22),transparent 60%),var(--surface);border:1px solid var(--line-2)}
 .end-box p{margin-top:8px;color:var(--text-2)}
@@ -202,9 +244,14 @@ section{padding:clamp(64px,8vw,104px) 0}
 @media (max-width:960px){
   .hero-top{grid-template-columns:minmax(0,1fr)}
   .hero-art{display:none}
-    .panel,.why{grid-template-columns:minmax(0,1fr)}
-  .tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .perks{grid-template-columns:1fr 1fr}
+    .panel,.trust,.faq-grid{grid-template-columns:minmax(0,1fr)}
+  .groups{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:minmax(0,1fr)}
+  .reviews{grid-template-columns:minmax(0,1fr)}
+  .trust-art{display:none}
+  .tabs{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .tab{grid-column:span 2}
+  .tab:nth-child(4),.tab:nth-child(5){grid-column:span 3}
   .head{display:block}
   .f-grid{grid-template-columns:1fr 1fr}
   .f-brand{grid-column:1/-1}
@@ -215,7 +262,11 @@ section{padding:clamp(64px,8vw,104px) 0}
   .hero{padding:24px 0 36px}
   .lead{margin-top:12px;font-size:15px}
   .r-head{margin:22px 0 10px;font-size:14px}
-                .tiles,.steps,.facts,.perks{grid-template-columns:minmax(0,1fr)}
+                .tiles,.steps,.groups,.principles,.orgs{grid-template-columns:minmax(0,1fr)}
+  .tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tab,.tab:nth-child(4){grid-column:auto}
+  .tab:nth-child(5){grid-column:1/-1}
+  .qa details p{padding-left:18px}
   .tile.main{grid-column:auto}
   .end-acts .btn{flex:1 1 auto}
 }
@@ -255,6 +306,7 @@ section{padding:clamp(64px,8vw,104px) 0}
   <symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></symbol>
   <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></symbol>
   <symbol id="i-news" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h6M7 13h10M7 16h7"/></symbol>
+  <symbol id="i-handshake" viewBox="0 0 24 24"><path d="M3 12l4-4 4 2 3-3 7 5"/><path d="M7 8v6l5 4 4-3M3 12v4l3 2M21 12v4l-3 2"/></symbol>
   <symbol id="i-percent" viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></symbol>
 </svg>
 
@@ -308,7 +360,7 @@ section{padding:clamp(64px,8vw,104px) 0}
       <div class="hero-top">
         <div class="hero-copy">
           <h1>Платформа для <span>автомоек, детейлинга</span> и&nbsp;автосервисов</h1>
-          <p class="lead">Объединяет автовладельцев, студии, мастеров и поставщиков. Заявки на услуги, работа, закупки и проверенные компании в одном месте.</p>
+          <p class="lead">Объединяет автовладельцев, студии, мастеров, поставщиков и партнёров. Заявки на услуги, работа, закупки и проверенные компании в одном месте.</p>
         </div>
         <div class="hero-art" aria-hidden="true"><img src="img/hero-roles.webp" width="1022" height="651" fetchpriority="high" alt=""></div>
       </div>
@@ -320,6 +372,7 @@ section{padding:clamp(64px,8vw,104px) 0}
         <button class="tab" role="tab" id="t-biz" aria-controls="p-biz" aria-selected="false" tabindex="-1"><svg class="icon"><use href="#i-store"/></svg>Руководителям бизнеса</button>
         <button class="tab" role="tab" id="t-pro" aria-controls="p-pro" aria-selected="false" tabindex="-1"><svg class="icon"><use href="#i-wrench"/></svg>Специалистам</button>
         <button class="tab" role="tab" id="t-sup" aria-controls="p-sup" aria-selected="false" tabindex="-1"><svg class="icon"><use href="#i-box"/></svg>Поставщикам</button>
+        <button class="tab" role="tab" id="t-par" aria-controls="p-par" aria-selected="false" tabindex="-1"><svg class="icon"><use href="#i-handshake"/></svg>Партнёрам</button>
       </div>
 
       <div class="panel" role="tabpanel" id="p-own" aria-labelledby="t-own">
@@ -330,6 +383,7 @@ section{padding:clamp(64px,8vw,104px) 0}
             <li><svg class="icon"><use href="#i-check"/></svg>Студии сами откликаются на заявку со своей ценой</li>
             <li><svg class="icon"><use href="#i-check"/></svg>Скидки по QR-коду и возврат по чекам</li>
           </ul>
+          <a class="btn reg" href="https://shmemka.github.io/sous/login/#/register">Зарегистрироваться как автовладелец<svg class="icon"><use href="#i-arrow"/></svg></a>
         </div>
         <div class="tiles">
           <a class="tile card main" href="https://shmemka.github.io/sous/orders/#/new"><span class="ti"><svg class="icon"><use href="#i-send"/></svg></span><span><b>Создать заявку на услугу</b><small>Опишите задачу, студии предложат цену и время</small></span><svg class="icon"><use href="#i-chev"/></svg></a>
@@ -348,6 +402,7 @@ section{padding:clamp(64px,8vw,104px) 0}
             <li><svg class="icon"><use href="#i-check"/></svg>Мультиаккаунт: администратор работает без вашего пароля</li>
             <li><svg class="icon"><use href="#i-check"/></svg>Бесплатное продвижение через акции</li>
           </ul>
+          <a class="btn reg" href="https://shmemka.github.io/sous/login/#/register">Зарегистрировать компанию<svg class="icon"><use href="#i-arrow"/></svg></a>
         </div>
         <div class="tiles">
           <a class="tile card main" href="https://shmemka.github.io/sous/vacancies/#/new"><span class="ti"><svg class="icon"><use href="#i-brief"/></svg></span><span><b>Разместить вакансию</b><small>Постоянная работа в студии, отклики мастеров с сертификатами</small></span><svg class="icon"><use href="#i-chev"/></svg></a>
@@ -366,6 +421,7 @@ section{padding:clamp(64px,8vw,104px) 0}
             <li><svg class="icon"><use href="#i-check"/></svg>Ставка за смену видна сразу</li>
             <li><svg class="icon"><use href="#i-check"/></svg>Сертификаты Учебного центра в профиле</li>
           </ul>
+          <a class="btn reg" href="https://shmemka.github.io/sous/login/#/register">Зарегистрироваться как специалист<svg class="icon"><use href="#i-arrow"/></svg></a>
         </div>
         <div class="tiles">
           <a class="tile card main" href="https://shmemka.github.io/sous/vacancies/"><span class="ti"><svg class="icon"><use href="#i-brief"/></svg></span><span><b>Найти работу</b><small>Вакансии автомоек, детейлинга и автосервисов</small></span><svg class="icon"><use href="#i-chev"/></svg></a>
@@ -384,6 +440,7 @@ section{padding:clamp(64px,8vw,104px) 0}
             <li><svg class="icon"><use href="#i-check"/></svg>Коллективные партии без посредников</li>
             <li><svg class="icon"><use href="#i-check"/></svg>Спрос по районам в аналитике</li>
           </ul>
+          <a class="btn reg" href="https://shmemka.github.io/sous/login/#/register">Зарегистрироваться как поставщик<svg class="icon"><use href="#i-arrow"/></svg></a>
         </div>
         <div class="tiles">
           <a class="tile card main" href="https://shmemka.github.io/sous/supply-requests/"><span class="ti"><svg class="icon"><use href="#i-doc"/></svg></span><span><b>Заявки студий на закупку</b><small>Откликайтесь на запросы материалов</small></span><svg class="icon"><use href="#i-chev"/></svg></a>
@@ -393,76 +450,182 @@ section{padding:clamp(64px,8vw,104px) 0}
           <a class="tile card" href="https://shmemka.github.io/sous/promos/#/new"><span class="ti"><svg class="icon"><use href="#i-tag"/></svg></span><span><b>Создать акцию</b><small>Предложение для студий</small></span><svg class="icon"><use href="#i-chev"/></svg></a>
         </div>
       </div>
+
+      <div class="panel" role="tabpanel" id="p-par" aria-labelledby="t-par" hidden>
+        <div class="p-info">
+          <p>Кофейни, фитнес, салоны и другие бизнесы запускают акции для клиентов автосферы.</p>
+          <ul class="checks">
+            <li><svg class="icon"><use href="#i-check"/></svg>QR-промокоды с проверкой на кассе</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Показ по региону и статусу участника</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Статистика показов и сканирований</li>
+          </ul>
+          <a class="btn reg" href="https://shmemka.github.io/sous/contacts/">Стать партнёром<svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="tiles">
+          <a class="tile card main" href="https://shmemka.github.io/sous/promos/#/new"><span class="ti"><svg class="icon"><use href="#i-tag"/></svg></span><span><b>Разместить промокод</b><small>Предложение для автовладельцев</small></span><svg class="icon"><use href="#i-chev"/></svg></a>
+          <a class="tile card" href="https://shmemka.github.io/sous/promos/"><span class="ti"><svg class="icon"><use href="#i-percent"/></svg></span><span><b>Акции участников</b><small>Что уже предлагают</small></span><svg class="icon"><use href="#i-chev"/></svg></a>
+          <a class="tile card" href="https://shmemka.github.io/sous/analytics/"><span class="ti"><svg class="icon"><use href="#i-chart"/></svg></span><span><b>Аналитика</b><small>Показы и конверсии</small></span><svg class="icon"><use href="#i-chev"/></svg></a>
+          <a class="tile card" href="https://shmemka.github.io/sous/events/"><span class="ti"><svg class="icon"><use href="#i-cal"/></svg></span><span><b>Мероприятия</b><small>Совместные события</small></span><svg class="icon"><use href="#i-chev"/></svg></a>
+          <a class="tile card" href="https://shmemka.github.io/sous/contacts/"><span class="ti"><svg class="icon"><use href="#i-chat"/></svg></span><span><b>Обсудить сотрудничество</b><small>Контакты сообщества</small></span><svg class="icon"><use href="#i-chev"/></svg></a>
+        </div>
+      </div>
       </div>
     </div>
   </section>
 
-  <!-- 2. Как это работает -->
+  <!-- 2. Как начать -->
   <section>
     <div class="wrap">
       <div class="head">
         <div>
-          <p class="kicker">Как это работает</p>
-          <h2 class="h2">Три шага от задачи до результата</h2>
+          <p class="kicker">Как начать</p>
+          <h2 class="h2">Три шага до полного доступа</h2>
         </div>
-        <p class="sub">Разделы можно смотреть без входа. Телефон понадобится, когда вы публикуете заявку или откликаетесь.</p>
+        <p class="sub">Разделы можно смотреть без входа. Телефон понадобится, когда вы публикуете, откликаетесь или пишете сообщение.</p>
       </div>
       <div class="steps">
-        <div class="step card"><span class="n">1</span><h3>Опишите задачу</h3><p>Заявка на услугу, вакансия, смена или закупка. Форма открывается сразу, черновик сохранится.</p></div>
-        <div class="step card"><span class="n">2</span><h3>Войдите по телефону</h3><p>Вход по коду, без паролей. После входа заявка уходит в публикацию.</p></div>
-        <div class="step card"><span class="n">3</span><h3>Получайте отклики</h3><p>Студии, мастера и поставщики отвечают в кабинете. Переписка, статусы и история в одном месте.</p></div>
+        <div class="step card"><span class="n">1</span><h3>Регистрация по роли</h3><p>Автовладелец, компания, специалист, поставщик или партнёр. Вход по номеру телефона.</p></div>
+        <div class="step card"><span class="n">2</span><h3>Проверка профиля</h3><p>Сверка с реестрами ФНС и проверка документов. Обычно один рабочий день.</p></div>
+        <div class="step card"><span class="n">3</span><h3>Работа на платформе</h3><p>Заявки, вакансии, смены, закупки и обучение. Отметка о проверке появится в профиле.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- 4. Почему СОУС -->
-  <section style="padding-top:0">
-    <div class="wrap why">
-      <div>
-        <p class="kicker">Зачем создан СОУС</p>
-        <h2 class="h2">Вместо десятка чатов, таблиц и досок объявлений</h2>
-        <p class="why-text">Клиенты больше не выбирают студию вслепую, руководители не ищут мастера на подмену часами, а химия не закупается по розничным ценам.</p>
-      </div>
-      <div class="facts">
-        <div class="fact card"><svg class="icon"><use href="#i-shield"/></svg><b>Проверка по ЕГРЮЛ</b><p>Компании проходят проверку, отметка видна в карточке и на карте.</p></div>
-        <div class="fact card"><svg class="icon"><use href="#i-cap"/></svg><b>Сертифицированные мастера</b><p>Квалификация подтверждается сертификатами Учебного центра.</p></div>
-        <div class="fact card"><svg class="icon"><use href="#i-percent"/></svg><b>Без комиссий с оборота</b><p>Все рабочие задачи в одном кабинете, без процента со сделок.</p></div>
-        <div class="fact card"><svg class="icon"><use href="#i-box"/></svg><b>Опт без посредников</b><p>Студии объединяются в коллективные закупки напрямую у дистрибьюторов.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5. Разделы платформы: каждый пункт ведёт в раздел -->
+  <!-- 3. Все разделы: те же группы, что в шапке, с пояснением -->
   <section style="padding-top:0">
     <div class="wrap">
       <div class="head">
         <div>
-          <p class="kicker">Разделы</p>
-          <h2 class="h2">Что входит в платформу</h2>
+          <p class="kicker">Разделы платформы</p>
+          <h2 class="h2">Что есть на платформе</h2>
         </div>
+        <p class="sub">Те же разделы, что в меню, сгруппированы по задачам и с коротким пояснением.</p>
       </div>
-      <div class="perks">
-        <a class="perk card" href="https://shmemka.github.io/sous/sous-map/"><svg class="icon"><use href="#i-pin"/></svg><b>СОУС Карты и каталог компаний</b><span>Точки по городам, часы работы, реальные отзывы и отметка проверки ЕГРЮЛ</span><span class="go">Открыть карту <svg class="icon"><use href="#i-arrow"/></svg></span></a>
-        <a class="perk card" href="https://shmemka.github.io/sous/vacancies/"><svg class="icon"><use href="#i-brief"/></svg><b>Вакансии и срочные подмены</b><span>Постоянная работа в студиях и разовые смены с понятной ставкой за день</span><span class="go">Смотреть вакансии <svg class="icon"><use href="#i-arrow"/></svg></span></a>
-        <a class="perk card" href="https://shmemka.github.io/sous/suppliers/"><svg class="icon"><use href="#i-cart"/></svg><b>Коллективные закупки и тендеры</b><span>Оптовые партии напрямую от дистрибьюторов и заявки студий на материалы</span><span class="go">Перейти к закупкам <svg class="icon"><use href="#i-arrow"/></svg></span></a>
-        <a class="perk card" href="https://shmemka.github.io/sous/calculator/"><svg class="icon"><use href="#i-calc"/></svg><b>Калькулятор расхода и аналитика</b><span>Себестоимость на один автомобиль, прогноз закупок и спрос по районам</span><span class="go">Посчитать расход <svg class="icon"><use href="#i-arrow"/></svg></span></a>
-        <a class="perk card" href="https://shmemka.github.io/sous/dashboard/"><svg class="icon"><use href="#i-layers"/></svg><b>Мультиаккаунт для команды</b><span>Администратор ведёт заявки, сканер промокодов и закупки без передачи доступа</span><span class="go">В кабинет <svg class="icon"><use href="#i-arrow"/></svg></span></a>
-        <a class="perk card" href="https://shmemka.github.io/sous/feed/"><svg class="icon"><use href="#i-users"/></svg><b>Акции, Учебный центр и сообщество</b><span>Скидки по QR-коду, возврат по чекам, курсы с сертификацией и отраслевые чаты</span><span class="go">В сообщество <svg class="icon"><use href="#i-arrow"/></svg></span></a>
+      <div class="groups">
+        <div class="group card">
+          <h3><svg class="icon"><use href="#i-brief"/></svg>Работа</h3>
+          <a href="https://shmemka.github.io/sous/vacancies/"><b>Вакансии и работа<svg class="icon"><use href="#i-chev"/></svg></b><small>Постоянная работа и поиск сотрудников</small></a>
+          <a href="https://shmemka.github.io/sous/specialists/"><b>Специалисты и резюме<svg class="icon"><use href="#i-chev"/></svg></b><small>Мастера с подтверждённым опытом</small></a>
+          <a href="https://shmemka.github.io/sous/gigs/"><b>Подработки и подмены<svg class="icon"><use href="#i-chev"/></svg></b><small>Смены с оплатой в тот же день</small></a>
+        </div>
+        <div class="group card">
+          <h3><svg class="icon"><use href="#i-car"/></svg>Автовладельцам</h3>
+          <a href="https://shmemka.github.io/sous/orders/"><b>Заявки на услуги<svg class="icon"><use href="#i-chev"/></svg></b><small>Исполнители откликаются со своей ценой</small></a>
+          <a href="https://shmemka.github.io/sous/promos/"><b>Акции и кэшбэк<svg class="icon"><use href="#i-chev"/></svg></b><small>Скидки по QR-коду</small></a>
+          <a href="https://shmemka.github.io/sous/companies/"><b>Мойки, детейлинг, сервисы<svg class="icon"><use href="#i-chev"/></svg></b><small>Только проверенные компании</small></a>
+          <a href="https://shmemka.github.io/sous/sous-map/"><b>СОУС Карты<svg class="icon"><use href="#i-chev"/></svg></b><small>Студии и сервисы на карте</small></a>
+        </div>
+        <div class="group card">
+          <h3><svg class="icon"><use href="#i-box"/></svg>Закупки и поставщики</h3>
+          <a href="https://shmemka.github.io/sous/supply-requests/"><b>Заявки на закупку<svg class="icon"><use href="#i-chev"/></svg></b><small>Запросы от бизнеса</small></a>
+          <a href="https://shmemka.github.io/sous/suppliers/?tab=purchases"><b>Коллективные закупки<svg class="icon"><use href="#i-chev"/></svg></b><small>Партии от поставщиков</small></a>
+          <a href="https://shmemka.github.io/sous/suppliers/"><b>Поставщики и дистрибьюторы<svg class="icon"><use href="#i-chev"/></svg></b><small>Каталог и прайсы</small></a>
+        </div>
+        <div class="group card">
+          <h3><svg class="icon"><use href="#i-layers"/></svg>Сервисы</h3>
+          <a href="https://shmemka.github.io/sous/calculator/"><b>Калькулятор расхода химии<svg class="icon"><use href="#i-chev"/></svg></b><small>Себестоимость одной машины</small></a>
+          <a href="https://shmemka.github.io/sous/analytics/"><b>Аналитика для бизнеса<svg class="icon"><use href="#i-chev"/></svg></b><small>Спрос, ставки и цены по регионам</small></a>
+        </div>
+        <div class="group card">
+          <h3><svg class="icon"><use href="#i-chat"/></svg>Сообщество</h3>
+          <a href="https://shmemka.github.io/sous/feed/"><b>Лента новостей<svg class="icon"><use href="#i-chev"/></svg></b><small>Новости участников и отрасли</small></a>
+          <a href="https://shmemka.github.io/sous/chats/"><b>Чаты и общение<svg class="icon"><use href="#i-chev"/></svg></b><small>Каналы по ролям</small></a>
+          <a href="https://shmemka.github.io/sous/blacklist/"><b>Чёрные списки<svg class="icon"><use href="#i-chev"/></svg></b><small>Недобросовестные участники</small></a>
+          <a href="https://shmemka.github.io/sous/training/"><b>Учебный центр<svg class="icon"><use href="#i-chev"/></svg></b><small>Курсы и сертификация мастеров</small></a>
+          <a href="https://shmemka.github.io/sous/events/"><b>Мероприятия и события<svg class="icon"><use href="#i-chev"/></svg></b><small>Выставки, встречи, обучение</small></a>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- 6. Финальный призыв -->
+  <!-- 4. Доверие и сообщество -->
+  <section style="padding-top:0">
+    <div class="wrap trust">
+      <div>
+        <p class="kicker">Принципы платформы</p>
+        <h2 class="h2">Доверие строится на правилах</h2>
+        <div class="principles">
+          <div class="pr card"><svg class="icon"><use href="#i-shield"/></svg><b>Проверка</b><p>Компании и специалисты проверяются по реестрам ФНС и документам.</p></div>
+          <div class="pr card"><svg class="icon"><use href="#i-cap"/></svg><b>Сертификация мастеров</b><p>Программы согласованы с профессиональными стандартами.</p></div>
+          <div class="pr card"><svg class="icon"><use href="#i-doc"/></svg><b>Единые стандарты</b><p>Отраслевой кодекс, справедливые тарифы, защита от демпинга.</p></div>
+          <div class="pr card"><svg class="icon"><use href="#i-users"/></svg><b>Закрытое сообщество</b><p>Раздельная видимость данных между участниками.</p></div>
+        </div>
+        <div class="orgs">
+          <div class="org card"><img src="img/logo.png" alt="" width="36" height="36"><span>Всероссийская Общественная Организация развития сферы Автоуслуг</span></div>
+          <div class="org card"><img src="img/logo.png" alt="" width="36" height="36"><span>Национальное Профессиональное Сообщество Автомойки и Детейлинга</span></div>
+        </div>
+        <details class="manifest card">
+          <summary>Манифест СОУС<svg class="icon"><use href="#i-down"/></svg></summary>
+          <div class="m-body">
+            <p>На протяжении десятилетий российская индустрия Автоуслуг существовала как совокупность разрозненных игроков: сервисные предприятия, мастера, поставщики и клиенты действовали в информационной изоляции друг от друга.</p>
+            <p>СОУС — это ответ индустрии на её собственные системные вызовы. Мы создаём единое верифицированное пространство, в котором все участники взаимодействуют по понятным правилам, подтверждают свои полномочия документально и несут обязательства по качеству услуг и товаров перед сообществом и конечным потребителем.</p>
+            <p>Наша миссия — формирование зрелой профессиональной среды, в которой добросовестная работа, квалификация и репутация получают системное преимущество.</p>
+          </div>
+        </details>
+      </div>
+      <div class="trust-art" aria-hidden="true"><img src="img/trust.webp" alt="" width="1020" height="635" loading="lazy"></div>
+    </div>
+  </section>
+
+  <!-- 5. Отзывы: по одному на ключевую роль -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="kicker">Отзывы</p>
+          <h2 class="h2">Опыт участников</h2>
+        </div>
+      </div>
+      <div class="reviews">
+        <article class="rev card"><span class="role">Автовладелец</span><q>Нашла проверенную студию в пяти минутах от дома, записалась онлайн и получила скидку 20% по партнёрскому промокоду. Итоговый чек совпал с предварительной калькуляцией.</q><div class="who"><i>МЛ</i><div><b>Марина Литвин</b><small>Клиент платформы, Москва</small></div></div></article>
+        <article class="rev card"><span class="role">Компания</span><q>За первый квартал закрыли четыре вакансии, которые ранее оставались открытыми по полугоду. Приходят мастера с подтверждённым опытом, портфолио и рекомендациями.</q><div class="who"><i>АВ</i><div><b>Андрей Волков</b><small>Детейлинг-студия «Блеск», Москва</small></div></div></article>
+        <article class="rev card"><span class="role">Специалист</span><q>После сертификационной программы по керамике средний чек по моим заказам вырос почти вдвое. Работодатели отвечают на отклик в тот же день, а не через неделю.</q><div class="who"><i>ИК</i><div><b>Илья Князев</b><small>Старший детейлер, 7 лет в индустрии</small></div></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Частые вопросы (тексты с coyc.pro) -->
+  <section style="padding-top:0" id="faq">
+    <div class="wrap faq-grid">
+      <div>
+        <p class="kicker">Частые вопросы</p>
+        <h2 class="h2">Правила и процедуры сообщества</h2>
+        <div class="ask card">
+          <b>Не нашли ответ?</b>
+          <p>Напишите на почту или через форму обратной связи.</p>
+          <a class="go" href="mailto:myAutoClan@yandex.ru">myAutoClan@yandex.ru</a>
+        </div>
+      </div>
+      <div class="qa">
+          <details open><summary><span class="num">01</span>Как проходит верификация участников?<svg class="icon"><use href="#i-down"/></svg></summary><p>Верификация проводится в два этапа. На первом платформа автоматически сверяет ИНН/ОГРН компании или ИП с реестрами ФНС, подтверждая действующий статус юридического лица. На втором этапе специалист службы модерации проверяет загруженные документы — выписки, лицензии, правоустанавливающие бумаги — и сопоставляет их с публичной информацией. Средний срок — один рабочий день, по итогу резидент получает подтверждённый статус в профиле.</p></details>
+          <details><summary><span class="num">02</span>Какие критерии сертификации мастеров?<svg class="icon"><use href="#i-down"/></svg></summary><p>Сертификационные программы предполагают очное и дистанционное обучение с аккредитованными преподавателями, итоговый теоретический экзамен и практическую работу под наблюдением комиссии. Критерии оценки согласованы с Профессиональным Сообществом и соответствуют международным стандартам IDA. Сертификат действителен 1 год, по истечении этого срока требуется повторная аттестация для поддержания квалификации.</p></details>
+          <details><summary><span class="num">03</span>Что входит в аналитические расчёты?<svg class="icon"><use href="#i-down"/></svg></summary><p>Ежеквартальные отчёты содержат агрегированные данные по рынку: динамика средних чеков в разрезе регионов и сегментов, benchmark-ставки оплаты труда, индексы спроса, сезонные коэффициенты, структура расходов типового предприятия и методология расчёта справедливых тарифов. Отчёты формируются на анонимизированных данных резидентов и доступны резидентам сообщества.</p></details>
+          <details><summary><span class="num">04</span>Какие гарантии качества услуг предоставляет платформа?<svg class="icon"><use href="#i-down"/></svg></summary><p>Все резиденты принимают на себя обязательства по SOUS Detailing Standard и единому отраслевому кодексу делового оборота. В случае потребительского спора клиент оформляет претензию через платформу, после чего служба модерации организует внутреннее разбирательство с привлечением независимых экспертов. Подтверждённое нарушение влечёт санкции — от предупреждения до исключения из числа резидентов с занесением в отраслевой реестр.</p></details>
+          <details><summary><span class="num">05</span>Как стать отраслевым партнёром?<svg class="icon"><use href="#i-down"/></svg></summary><p>Партнёрство доступно производителям автохимии, автомобильным брендам, страховым компаниям, профильным ассоциациям и образовательным учреждениям. Необходимо направить запрос через раздел «Партнёрство», после чего коммерческая служба согласует формат сотрудничества: совместные сертификационные программы, интеграция в аналитические отчёты, адресные маркетинговые активности. Соглашение оформляется договором с фиксированными KPI.</p></details>
+          <div class="rest" hidden>
+          <details><summary><span class="num">06</span>Какие международные стандарты применяются?<svg class="icon"><use href="#i-down"/></svg></summary><p>Платформа опирается на стандарты ISO 9001 (системы менеджмента качества) и ISO 14001 (экологический менеджмент), методические рекомендации International Detailing Association и отраслевые регламенты RCWA. Для российских резидентов применяется SOUS Detailing Standard как адаптация международной практики с учётом требований ГОСТ и законодательства о защите прав потребителей.</p></details>
+          <details><summary><span class="num">07</span>Есть ли программы для учебных заведений?<svg class="icon"><use href="#i-down"/></svg></summary><p>Да, действует меморандум с профильными техническими университетами и колледжами. Образовательные учреждения получают безвозмездный доступ к учебному центру и методическим материалам, а студенты — возможность стажировок у компаний-резидентов с последующим трудоустройством. Совместные программы утверждаются отдельным соглашением на календарный год.</p></details>
+          <details><summary><span class="num">08</span>Как устроена система коллективных закупок?<svg class="icon"><use href="#i-down"/></svg></summary><p>Поставщик публикует предложение с минимальным порогом набора — например, 500 литров профессиональной химии для керамики. Резиденты заявляют свой объём в течение регламентного срока. При достижении порога сделка автоматически переходит в стадию согласования документов и эскроу-оплаты напрямую с продавцом. Система контролирует сроки отгрузки, качество поставляемого товара и корректность расчётов между сторонами.</p></details>
+          <details><summary><span class="num">09</span>Какие юридические инструменты доступны резидентам?<svg class="icon"><use href="#i-down"/></svg></summary><p>Резидентам доступны типовые договоры (трудовой, подряда, поставки, оказания услуг), согласованные с партнёрскими юридическими бюро, консультации по трудовым и потребительским спорам, шаблоны претензий и процессуальных документов. Для сетевых резидентов доступна расширенная поддержка: сопровождение сделок, подготовка заключений по нетиповым ситуациям и представительство интересов в отраслевых разбирательствах.</p></details>
+          <details><summary><span class="num">10</span>Как обеспечить безопасность данных?<svg class="icon"><use href="#i-down"/></svg></summary><p>Платформа соответствует требованиям 152-ФЗ «О персональных данных» и размещена на сертифицированных мощностях Yandex Cloud. Все финансовые операции проводятся через лицензированный платёжный шлюз «Точка банка» с соблюдением стандарта PCI DSS. Раздельная видимость данных между ролями реализована на уровне архитектуры: работодатели не видят других работодателей, специалисты — других специалистов того же уровня.</p></details>
+          <details><summary><span class="num">11</span>Какие условия отзыва доступа к платформе?<svg class="icon"><use href="#i-down"/></svg></summary><p>Доступ резидента к платформе может быть отозван по одному из оснований: подтверждённое нарушение отраслевого кодекса делового оборота, фальсификация представленных документов, многократные подтверждённые потребительские претензии, демпинг в нарушение методики справедливых тарифов. Процедура отзыва предусматривает предварительное уведомление, возможность предоставления возражений и рассмотрение дела апелляционной комиссией сообщества.</p></details>
+          </div>
+        <button class="btn show-more" id="faq-more" type="button">Показать ещё 6 вопросов</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Финальный призыв -->
   <section class="end">
     <div class="wrap">
       <div class="end-box">
         <div>
-          <h2 class="h2">Начните работу в СОУС</h2>
-          <p>Вход по телефону открывает заявки, отклики, мультиаккаунт и переписку.</p>
+          <h2 class="h2">Вступайте в сообщество автоуслуг</h2>
+          <p>Зарегистрируйтесь, пройдите проверку и получите доступ к работе, заявкам, закупкам и аналитике.</p>
         </div>
         <div class="end-acts">
           <a class="btn lg primary" href="https://shmemka.github.io/sous/login/#/register">Создать аккаунт</a>
-          <a class="btn lg" href="https://shmemka.github.io/sous/login/">Войти</a>
+          <a class="btn lg" href="https://shmemka.github.io/sous/contacts/">Связаться с сообществом</a>
         </div>
       </div>
     </div>
@@ -529,6 +692,9 @@ section{padding:clamp(64px,8vw,104px) 0}
     if(!drawer.hidden){setDrawer(false);return}
     var o=dds.filter(function(b){return b.getAttribute('aria-expanded')==='true'})[0];if(o){closeAll();o.focus()}
   });
+  // Ещё вопросы
+  var more=document.getElementById('faq-more'),rest=document.querySelector('.qa .rest');
+  if(more)more.addEventListener('click',function(){rest.hidden=false;more.remove()});
   // Вкладки ролей: клик и стрелки
   var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
   function select(t,focus){
