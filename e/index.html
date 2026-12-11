@@ -271,8 +271,6 @@ section{padding:clamp(64px,8vw,104px) 0}
 @media (max-width:720px){
   .tabs{grid-template-columns:minmax(0,1fr);gap:2px;padding:4px}
   .tab{flex-direction:row;justify-content:flex-start;gap:12px;min-height:46px;padding:0 14px;font-size:15px;text-align:left}
-  .tab::after{content:"";width:7px;height:7px;margin-left:auto;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);opacity:.45}
-  .tab[aria-selected="true"]::after{opacity:1}
   .tab .icon{width:20px;height:20px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
@@ -504,7 +502,6 @@ section{padding:clamp(64px,8vw,104px) 0}
           <p class="kicker">Разделы платформы</p>
           <h2 class="h2">Что есть на платформе</h2>
         </div>
-        <p class="sub">Те же разделы, что в меню, сгруппированы по задачам и с коротким пояснением.</p>
       </div>
       <div class="groups">
         <div class="group card">
