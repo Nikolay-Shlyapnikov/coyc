@@ -1,0 +1,101 @@
+# СОУС — лендинг для автовладельцев
+
+Рекламный лендинг (РСЯ) на отдельном домене. Все кнопки ведут на платформу
+coyc.pro и переносят туда UTM-метки.
+
+Стек и соглашения взяты из `sous-platform`, чтобы код был знаком той же
+команде: Next.js 16 (App Router), React 19 + React Compiler, Tailwind CSS 4,
+Radix UI, lucide-react, тот же `tsconfig` (strict, `exactOptionalPropertyTypes`),
+те же правила ESLint и Prettier.
+
+## Команды
+
+```bash
+npm install
+npm run dev        # http://localhost:3000
+npm run build      # статическая сборка в out/
+npm run check-all  # typecheck + lint + prettier
+```
+
+Node 20 (`.nvmrc`), как на платформе.
+
+## Структура
+
+```
+src/
+├── app/
+│   ├── layout.tsx            # шрифты, метаданные, Метрика
+│   ├── page.tsx              # порядок блоков
+│   ├── globals.css           # токены (@theme) и базовые стили
+│   └── _components/          # блоки страницы: Hero, HowItWorks, WhyUs, Perks,
+│                             # Purchases, Faq, ClosingCta, MobileBar
+├── components/
+│   ├── ui/                   # Button, Accordion, Badge (API как в UI-ките платформы)
+│   ├── layout/               # Header, Footer
+│   ├── analytics/            # YandexMetrika
+│   ├── PlatformLink.tsx      # ссылка на coyc.pro: UTM + цель Метрики
+│   └── Icon.tsx              # иконки по имени из content.ts
+├── lib/
+│   ├── content.ts            # ВСЕ тексты лендинга
+│   ├── metrika.ts            # список целей и reachGoal()
+│   ├── utm.ts                # перенос utm_* и yclid
+│   ├── env.ts                # NEXT_PUBLIC_* настройки
+│   └── cn.ts
+└── assets/logo.png
+```
+
+Раскладка та же, что описана в `src/components/ui/README.md` платформы:
+атомы в `components/ui`, общие компоненты в `components`, блоки конкретной
+страницы в `app/_components`. Тексты меняются только в `lib/content.ts`,
+как `src/app/concept/lib/content.ts` на платформе.
+
+## Настройки
+
+Скопируйте `.env.example` в `.env.local`.
+
+| Переменная                 | Назначение                                              |
+| -------------------------- | ------------------------------------------------------- |
+| `NEXT_PUBLIC_PLATFORM_URL` | Куда ведут кнопки, по умолчанию `https://coyc.pro`      |
+| `NEXT_PUBLIC_YM_ID`        | Номер счётчика Метрики. Пусто — Метрика не подключается |
+| `NEXT_PUBLIC_NOINDEX`      | `1` — запрет индексации (тестовый домен)                |
+| `NEXT_PUBLIC_BASE_PATH`    | Только для размещения в подпапке                        |
+
+## Яндекс Метрика
+
+Код счётчика такой же, как в `src/components/DeferredAnalytics.tsx`
+платформы (webvisor, карта кликов, trackLinks, accurateTrackBounce). Разница
+одна: на лендинге счётчик грузится сразу, без задержки в 5 секунд, иначе
+быстрые уходы из рекламы не попадут в визиты.
+
+Каждая кнопка отправляет цель. В Метрике их нужно создать как цели типа
+«JavaScript-событие» с этими идентификаторами (`src/lib/metrika.ts`):
+
+| Цель                 | Кнопка                                             |
+| -------------------- | -------------------------------------------------- |
+| `cta_header_order`   | Шапка: «Подобрать исполнителя»                     |
+| `cta_hero_order`     | Первый экран: «Найти мойку или детейлинг»          |
+| `cta_hero_verify`    | Первый экран: «Проверить исполнителя»              |
+| `cta_hero_promo`     | Первый экран: «Сэкономить на уходе за авто»        |
+| `cta_hero_concierge` | Первый экран: «Напишите консьержу»                 |
+| `cta_direct_request` | «Опубликовать заявку»                              |
+| `cta_concierge`      | «Поручить подбор консьержу»                        |
+| `cta_verify`         | Сравнение: «Проверить исполнителя»                 |
+| `cta_promo_near`     | Выгоды: «Показать акции рядом»                     |
+| `cta_points`         | Выгоды: «Начать копить баллы»                      |
+| `cta_purchases`      | Закупки: «Смотреть каталог закупок»                |
+| `cta_final_register` | Финал: «Получить подбор и защиту»                  |
+| `cta_mobile_order`   | Нижняя панель на телефоне: «Подобрать исполнителя» |
+| `cta_mobile_contact` | Нижняя панель на телефоне: консьерж                |
+
+Если лендинг пишет в счётчик платформы (110335010), в его настройках не
+должен стоять фильтр «Принимать данные только с указанных адресов», либо
+туда нужно добавить домен лендинга.
+
+## Размещение
+
+`npm run build` создаёт папку `out/` с готовыми HTML, CSS и JS. Её содержимое
+загружается в корень сайта на хостинге (например `public_html` на Рег.ру).
+Node.js на хостинге не нужен.
+
+Отличие от платформы: там `output: "standalone"` и Docker, здесь
+`output: "export"`, потому что у лендинга нет серверной логики.
