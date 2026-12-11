@@ -15,6 +15,7 @@ export const GOALS = {
   concierge: "cta_concierge",
   verify: "cta_verify",
   promoNear: "cta_promo_near",
+  bonusChoice: "cta_bonus_choice",
   points: "cta_points",
   purchases: "cta_purchases",
   finalRegister: "cta_final_register",

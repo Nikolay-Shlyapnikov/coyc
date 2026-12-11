@@ -4,7 +4,7 @@ import { PlatformLink } from "@/components/PlatformLink";
 import { Badge, Button } from "@/components/ui";
 import { purchasesContent } from "@/lib/content";
 
-/** §5 — Коллективные закупки (цены в иллюстрации условные). */
+/** §4 — Коллективные закупки (цены в иллюстрации условные). */
 export function Purchases() {
   const c = purchasesContent;
 

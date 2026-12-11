@@ -6,7 +6,7 @@ import { PlatformLink } from "@/components/PlatformLink";
 import { Button } from "@/components/ui";
 import { whyContent } from "@/lib/content";
 
-/** §3 — Сравнение «ищете сами» и «с СОУС» + строка о сообществе. */
+/** §6 — Цена и гарантия, проверка, защита: сравнение «сами» и «с СОУС» + сообщество. */
 export function WhyUs() {
   const c = whyContent;
 

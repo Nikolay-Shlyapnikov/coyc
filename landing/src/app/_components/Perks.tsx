@@ -2,13 +2,12 @@ import { ArrowRight } from "lucide-react";
 
 import { Icon } from "@/components/Icon";
 import { PlatformLink } from "@/components/PlatformLink";
-import { Badge, Button } from "@/components/ui";
+import { Badge } from "@/components/ui";
 import { perksContent } from "@/lib/content";
 
-/** §4 — Выгоды: список и иллюстрация-кошелёк (цифры условные). */
+/** §3 — Выгоды: акции рядом, бонус на выбор, баллы. Иллюстрация-кошелёк условная. */
 export function Perks() {
   const c = perksContent;
-  const [promoAction, pointsAction] = c.actions;
 
   return (
     <section id="perks" data-section="perks" className="section-y">
@@ -26,24 +25,20 @@ export function Perks() {
                 <div>
                   <b className="font-semibold">{item.title}</b>
                   <p className="text-base text-subtle">{item.text}</p>
+                  {"action" in item && (
+                    <PlatformLink
+                      path={item.action.path}
+                      goal={item.action.goal}
+                      className="mt-1 inline-flex min-h-11 items-center gap-1.5 font-semibold text-primary-500 transition-colors hover:text-primary-400"
+                    >
+                      {item.action.label}
+                      <ArrowRight size={18} aria-hidden="true" />
+                    </PlatformLink>
+                  )}
                 </div>
               </li>
             ))}
           </ul>
-
-          <div className="mt-9 flex flex-wrap gap-3">
-            <Button asChild size="lg" className="max-sm:w-full">
-              <PlatformLink path={promoAction.path} goal={promoAction.goal}>
-                {promoAction.label}
-                <ArrowRight size={20} aria-hidden="true" />
-              </PlatformLink>
-            </Button>
-            <Button asChild size="lg" variant="secondary" className="max-sm:w-full">
-              <PlatformLink path={pointsAction.path} goal={pointsAction.goal}>
-                {pointsAction.label}
-              </PlatformLink>
-            </Button>
-          </div>
         </div>
 
         <Wallet />

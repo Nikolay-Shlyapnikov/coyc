@@ -27,8 +27,9 @@ src/
 │   ├── layout.tsx            # шрифты, метаданные, Метрика
 │   ├── page.tsx              # порядок блоков
 │   ├── globals.css           # токены (@theme) и базовые стили
-│   └── _components/          # блоки страницы: Hero, HowItWorks, WhyUs, Perks,
-│                             # Purchases, Faq, ClosingCta, MobileBar
+│   └── _components/          # блоки в порядке страницы: Hero, HowItWorks,
+│                             # Perks, Purchases, DirectRequest, WhyUs, Faq,
+│                             # ClosingCta; плюс MobileBar
 ├── components/
 │   ├── ui/                   # Button, Accordion, Badge (API как в UI-ките платформы)
 │   ├── layout/               # Header, Footer
@@ -73,17 +74,18 @@ src/
 | Цель                 | Кнопка                                             |
 | -------------------- | -------------------------------------------------- |
 | `cta_header_order`   | Шапка: «Подобрать исполнителя»                     |
-| `cta_hero_order`     | Первый экран: «Найти мойку или детейлинг»          |
-| `cta_hero_verify`    | Первый экран: «Проверить исполнителя»              |
-| `cta_hero_promo`     | Первый экран: «Сэкономить на уходе за авто»        |
+| `cta_hero_order`     | Первый экран: «Заказать подбор исполнителя»        |
+| `cta_hero_verify`    | Первый экран: «Проверенные компании»               |
+| `cta_hero_promo`     | Первый экран: «Акции рядом»                        |
 | `cta_hero_concierge` | Первый экран: «Напишите консьержу»                 |
-| `cta_direct_request` | «Опубликовать заявку»                              |
-| `cta_concierge`      | «Поручить подбор консьержу»                        |
-| `cta_verify`         | Сравнение: «Проверить исполнителя»                 |
+| `cta_concierge`      | Консьерж: «Поручить подбор консьержу»              |
 | `cta_promo_near`     | Выгоды: «Показать акции рядом»                     |
+| `cta_bonus_choice`   | Выгоды: «Выбрать мой бонус»                        |
 | `cta_points`         | Выгоды: «Начать копить баллы»                      |
 | `cta_purchases`      | Закупки: «Смотреть каталог закупок»                |
-| `cta_final_register` | Финал: «Получить подбор и защиту»                  |
+| `cta_direct_request` | Прямые заявки: «Опубликовать заявку»               |
+| `cta_verify`         | Почему мы: «Проверить исполнителя»                 |
+| `cta_final_register` | Итог: «Получить подбор и защиту»                   |
 | `cta_mobile_order`   | Нижняя панель на телефоне: «Подобрать исполнителя» |
 | `cta_mobile_contact` | Нижняя панель на телефоне: консьерж                |
 

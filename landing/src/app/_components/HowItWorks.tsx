@@ -1,10 +1,10 @@
-import { ArrowRight, Send } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 import { PlatformLink } from "@/components/PlatformLink";
 import { Badge, Button } from "@/components/ui";
 import { howContent } from "@/lib/content";
 
-/** §2 — Консьерж: 4 шага и альтернатива «опубликовать заявку самому». */
+/** §2 — Консьерж-сервис: 4 шага и кнопка «Поручить подбор консьержу». */
 export function HowItWorks() {
   const c = howContent;
 
@@ -31,19 +31,6 @@ export function HowItWorks() {
             </li>
           ))}
         </ol>
-
-        <div className="mt-4 flex flex-col items-stretch justify-between gap-5 rounded-[var(--radius-card)] border border-dashed border-surface-hover p-7 sm:flex-row sm:items-center">
-          <div>
-            <b className="text-[19px]">{c.selfService.title}</b>
-            <p className="mt-1 text-subtle">{c.selfService.text}</p>
-          </div>
-          <Button asChild variant="secondary">
-            <PlatformLink path={c.selfService.action.path} goal={c.selfService.action.goal}>
-              <Send size={20} aria-hidden="true" />
-              {c.selfService.action.label}
-            </PlatformLink>
-          </Button>
-        </div>
 
         <div className="mt-10 flex justify-center">
           <Button asChild size="lg" className="max-sm:w-full">
