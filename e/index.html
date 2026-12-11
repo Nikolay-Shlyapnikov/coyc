@@ -109,16 +109,18 @@ section{padding:clamp(64px,8vw,104px) 0}
 .go{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:var(--primary);transition:gap .15s var(--ease)}
 
 /* ===== 1. Первый экран ===== */
-/* Первый экран всегда тёмный, в том числе в светлой теме */
-.hero{--surface:#160d09;--surface-2:#1d110c;--surface-hover:#251610;--line:rgba(255,130,64,.16);--line-2:rgba(255,130,64,.28);--line-3:rgba(255,130,64,.42);--text:#fff;--text-2:#d9cfc8;--text-3:#a08f85;--primary:#ff7033;--fill:rgba(255,224,204,.065);--fill-2:rgba(255,224,204,.12);color-scheme:dark;position:relative;overflow:clip;background:#0b0604;color:#fff;padding:clamp(40px,5vw,72px) 0 clamp(48px,6vw,80px)}
+.hero{position:relative;overflow:clip;background:var(--bg);color:var(--text);padding:clamp(40px,5vw,72px) 0 clamp(48px,6vw,80px)}
 .hero-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:32px;align-items:center}
 .hero-copy{position:relative;z-index:2}
 .hero-art{position:relative;margin:-24px -40px -24px 0;aspect-ratio:1022/651;-webkit-mask-image:radial-gradient(75% 80% at 60% 50%,#000 45%,transparent 100%);mask-image:radial-gradient(75% 80% at 60% 50%,#000 45%,transparent 100%)}
 .hero-art img{display:block;width:100%;height:100%;object-fit:cover}
+/* Рисунки: светлая версия для светлой темы */
+.art-light,html[data-theme="light"] .art-dark{display:none!important}
+html[data-theme="light"] .art-light{display:block!important}
 .hero h1{font:600 clamp(2.1rem,1.3rem + 2.8vw,3.5rem)/1.05 var(--font);letter-spacing:-.03em}
-.hero h1 span{color:#ff7033}
-.lead{margin-top:16px;font-size:17px;line-height:1.55;color:rgba(255,236,224,.86);max-width:540px}
-.r-head{margin:clamp(28px,4vw,44px) 0 14px;font-size:15px;font-weight:600;color:rgba(255,236,224,.86)}
+.hero h1 span{color:var(--primary)}
+.lead{margin-top:16px;font-size:17px;line-height:1.55;color:var(--text-2);max-width:540px}
+.r-head{margin:clamp(28px,4vw,44px) 0 14px;font-size:15px;font-weight:600;color:var(--text-2)}
 
 /* ===== 2. Возможности по разделам ===== */
 .roles{scroll-margin-top:80px}
@@ -365,7 +367,7 @@ section{padding:clamp(64px,8vw,104px) 0}
           <h1>Платформа для <span>автомоек, детейлинга</span> и&nbsp;автосервисов</h1>
           <p class="lead">Объединяет автовладельцев, студии, мастеров, поставщиков и партнёров. Заявки на услуги, работа, закупки и проверенные компании в одном месте.</p>
         </div>
-        <div class="hero-art" aria-hidden="true"><img src="img/hero-roles.webp" width="1022" height="651" fetchpriority="high" alt=""></div>
+        <div class="hero-art" aria-hidden="true"><img class="art-dark" src="img/hero-roles.webp" width="1022" height="651" fetchpriority="high" alt=""><img class="art-light" src="img/hero-roles-light.webp" width="1022" height="651" loading="lazy" alt=""></div>
       </div>
 
       <div class="roles" id="roles">
@@ -565,7 +567,7 @@ section{padding:clamp(64px,8vw,104px) 0}
           </div>
         </details>
       </div>
-      <div class="trust-art" aria-hidden="true"><img src="img/trust.webp" alt="" width="1020" height="635" loading="lazy"></div>
+      <div class="trust-art" aria-hidden="true"><img class="art-dark" src="img/trust.webp" alt="" width="1020" height="635" loading="lazy"><img class="art-light" src="img/trust-light.webp" alt="" width="1020" height="635" loading="lazy"></div>
     </div>
   </section>
 
