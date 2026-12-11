@@ -87,32 +87,28 @@ section{padding:clamp(64px,8vw,104px) 0}
 .go{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:var(--primary);transition:gap .15s var(--ease)}
 
 /* ===== 1. Первый экран ===== */
-.hero{position:relative;overflow:clip;background:#0b0604;color:#fff;padding:clamp(56px,7vw,96px) 0 clamp(56px,7vw,88px)}
-.hero-media{position:absolute;inset:0;pointer-events:none}
-.hero-media img{position:absolute;top:0;right:0;width:min(1280px,100%);height:100%;object-fit:cover;object-position:80% 34%}
-.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0604 0%,#0b0604 36%,rgba(11,6,4,.7) 56%,rgba(11,6,4,.15) 80%,rgba(11,6,4,.05) 100%),linear-gradient(180deg,rgba(11,6,4,.3) 0%,rgba(11,6,4,0) 24%,rgba(11,6,4,.2) 70%,#0b0604 100%)}
-.hero-copy{position:relative;z-index:2;max-width:620px}
+.hero{position:relative;overflow:clip;background:#0b0604;color:#fff;padding:clamp(40px,5vw,72px) 0 clamp(48px,6vw,80px)}
+.hero-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:32px;align-items:center}
+.hero-copy{position:relative;z-index:2}
+.hero-art{position:relative;margin:-24px -40px -24px 0;aspect-ratio:1022/651;-webkit-mask-image:radial-gradient(75% 80% at 60% 50%,#000 45%,transparent 100%);mask-image:radial-gradient(75% 80% at 60% 50%,#000 45%,transparent 100%)}
+.hero-art img{display:block;width:100%;height:100%;object-fit:cover}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:rgba(255,236,224,.86);margin-bottom:16px}
 .eyebrow i{width:8px;height:8px;flex:none;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(66,201,122,.18)}
-.hero h1{font:600 clamp(2.3rem,1.4rem + 3vw,3.7rem)/1.05 var(--font);letter-spacing:-.03em}
+.hero h1{font:600 clamp(2.1rem,1.3rem + 2.8vw,3.5rem)/1.05 var(--font);letter-spacing:-.03em}
 .hero h1 span{color:#ff7033}
-.lead{margin-top:18px;font-size:17px;line-height:1.55;color:rgba(255,236,224,.86);max-width:540px}
-.acts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}
-.act{position:relative;display:flex;flex-direction:column;gap:4px;padding:18px 56px 18px 18px;border-radius:var(--r-card);background:rgba(22,13,9,.78);border:1px solid rgba(255,130,64,.28);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:border-color .16s var(--ease),background .16s var(--ease),transform .16s var(--ease)}
-.act:hover{border-color:rgba(255,130,64,.6);background:rgba(37,22,16,.9);transform:translateY(-2px)}
-.act small{font-size:13px;color:rgba(255,236,224,.7)}
-.act b{font-size:17px;font-weight:600}
-.act .arr{position:absolute;right:14px;top:50%;translate:0 -50%;width:32px;height:32px;border-radius:9px;display:grid;place-items:center;background:rgba(255,224,204,.08);color:#ff7033;transition:background .16s var(--ease),color .16s var(--ease)}
-.act:hover .arr,.act.main .arr{background:var(--accent-fill);color:#fff;box-shadow:var(--accent-ring)}
-.act.main{border-color:rgba(255,112,51,.55);background:linear-gradient(150deg,rgba(217,65,10,.3),rgba(22,13,9,.82) 65%)}
-.note{display:flex;align-items:flex-start;gap:8px;margin-top:14px;font-size:13px;color:rgba(255,236,224,.7)}
-.note .icon{width:16px;height:16px;color:var(--ok);margin-top:1px}
-.quick{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:26px}
-.quick span{font-size:13px;color:rgba(255,236,224,.6);margin-right:4px}
-.quick a{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:999px;font-size:13px;font-weight:500;color:#fff;background:rgba(255,224,204,.08);border:1px solid rgba(255,224,204,.14);transition:background .15s var(--ease),border-color .15s var(--ease)}
-.quick a:hover{background:rgba(255,224,204,.14);border-color:rgba(255,224,204,.28)}
+.lead{margin-top:16px;font-size:17px;line-height:1.55;color:rgba(255,236,224,.86);max-width:540px}
+.r-head{margin:clamp(28px,4vw,44px) 0 14px;font-size:15px;font-weight:600;color:rgba(255,236,224,.86)}
+.r-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.r-tile{position:relative;display:flex;flex-direction:column;gap:6px;min-height:100%;padding:20px 20px 18px;border-radius:var(--r-card);background:rgba(22,13,9,.82);border:1px solid rgba(255,130,64,.24);transition:border-color .16s var(--ease),background .16s var(--ease),transform .16s var(--ease)}
+.r-tile:hover{border-color:rgba(255,130,64,.6);background:rgba(37,22,16,.92);transform:translateY(-2px)}
+.r-ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:8px;background:rgba(255,112,51,.14);color:#ff7033}
+.r-ic .icon{width:22px;height:22px}
+.r-tile b{font-size:17px;font-weight:600;line-height:1.25}
+.r-tile small{font-size:14px;line-height:1.45;color:rgba(255,236,224,.72);flex:1}
+.r-tile .go{margin-top:8px;color:#ff7033}
+.r-tile:hover .go{gap:10px}
 
-/* ===== 2. Кто вы ===== */
+/* ===== 2. Возможности по разделам ===== */
 .roles{border-top:1px solid var(--line)}
 .tabs{display:flex;gap:4px;padding:4px;border-radius:12px;background:var(--fill);overflow-x:auto;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
@@ -188,7 +184,9 @@ section{padding:clamp(64px,8vw,104px) 0}
 @media (max-width:960px){
   .nav{display:none}
   .burger{display:inline-flex}
-  .hero-media img{object-position:72% 30%;opacity:.55}
+  .hero-top{grid-template-columns:minmax(0,1fr)}
+  .hero-art{display:none}
+  .r-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .panel,.why{grid-template-columns:minmax(0,1fr)}
   .perks{grid-template-columns:1fr 1fr}
   .head{display:block}
@@ -198,8 +196,18 @@ section{padding:clamp(64px,8vw,104px) 0}
 @media (max-width:640px){
   .wrap,.top-in{width:calc(100% - 32px)}
   .top-in{height:56px}
-  .hero{padding:40px 0 48px}
-  .acts,.tiles,.steps,.facts,.perks{grid-template-columns:minmax(0,1fr)}
+  .hero{padding:24px 0 36px}
+  .eyebrow{font-size:13px;margin-bottom:12px}
+  .lead{margin-top:12px;font-size:15px}
+  .r-head{margin:22px 0 10px;font-size:14px}
+  .r-grid{gap:8px}
+  .r-tile{gap:4px;padding:12px}
+  .r-ic{width:34px;height:34px;border-radius:10px;margin-bottom:4px}
+  .r-ic .icon{width:19px;height:19px}
+  .r-tile b{font-size:15px}
+  .r-tile small{font-size:12.5px;line-height:1.4}
+  .r-tile .go{display:none}
+  .tiles,.steps,.facts,.perks{grid-template-columns:minmax(0,1fr)}
   .tile.main{grid-column:auto}
   .tab{flex:none}
   .end-acts .btn{flex:1 1 auto}
@@ -228,6 +236,9 @@ section{padding:clamp(64px,8vw,104px) 0}
   <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
   <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></symbol>
   <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 4.5-9 4.5-9-4.5L12 3z"/><path d="M3 12l9 4.5 9-4.5M3 16.5l9 4.5 9-4.5"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 17H3v-5l2-5h14l2 5v5h-2"/><path d="M3 12h18"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/><path d="M9.5 17h5"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 10v10h16V10"/><path d="M3 4h18l-1.5 6h-15z"/><path d="M10 20v-5h4v5"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-3-3 8-8"/><path d="M14.7 6.3L10 11 4 5l2-2 6 6"/></symbol>
   <symbol id="i-percent" viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></symbol>
 </svg>
 
@@ -262,54 +273,64 @@ section{padding:clamp(64px,8vw,104px) 0}
 </header>
 
 <main id="app" tabindex="-1">
-  <!-- 1. Что это, для кого и главное действие в один клик -->
+  <!-- 1. Что это за платформа и вход по разделам для каждого участника -->
   <section class="hero">
-    <div class="hero-media" aria-hidden="true"><img src="img/hero-studio.jpg" width="1376" height="768" fetchpriority="high" alt=""></div>
     <div class="wrap">
-      <div class="hero-copy">
-        <p class="eyebrow"><i></i>Компании проверены по ЕГРЮЛ, без комиссий с оборота</p>
-        <h1>Платформа для <span>автомоек, детейлинга</span> и&nbsp;автосервисов</h1>
-        <p class="lead">Автовладельцы находят проверенную студию, студии нанимают мастеров и закупают материалы оптом, мастера берут смены и заказы.</p>
-        <div class="acts">
-          <a class="act main" href="https://shmemka.github.io/sous/orders/#/new">
-            <small>Нужна мойка, детейлинг или ремонт</small>
-            <b>Создать заявку</b>
-            <span class="arr"><svg class="icon"><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="act" href="https://shmemka.github.io/sous/vacancies/#/new">
-            <small>Ищете мастера в студию</small>
-            <b>Разместить вакансию</b>
-            <span class="arr"><svg class="icon"><use href="#i-arrow"/></svg></span>
-          </a>
+      <div class="hero-top">
+        <div class="hero-copy">
+          <p class="eyebrow"><i></i>Компании проверены по ЕГРЮЛ, без комиссий с оборота</p>
+          <h1>Платформа для <span>автомоек, детейлинга</span> и&nbsp;автосервисов</h1>
+          <p class="lead">Объединяет автовладельцев, студии, мастеров и поставщиков. Заявки на услуги, работа, закупки и проверенные компании в одном месте.</p>
         </div>
-        <p class="note"><svg class="icon"><use href="#i-check"/></svg>Форму можно заполнить без регистрации, вход по телефону нужен только для публикации</p>
-        <div class="quick">
-          <span>Ещё:</span>
-          <a href="https://shmemka.github.io/sous/sous-map/">Студии на карте</a>
-          <a href="https://shmemka.github.io/sous/gigs/">Смены и подработки</a>
-          <a href="https://shmemka.github.io/sous/supply-requests/">Заявки на закупку</a>
-          <a href="#roles">Все сценарии</a>
-        </div>
+        <div class="hero-art" aria-hidden="true"><img src="img/hero-roles.webp" width="1022" height="651" fetchpriority="high" alt=""></div>
       </div>
+
+      <p class="r-head" id="r-head">Возможности для каждого участника</p>
+      <ul class="r-grid" aria-labelledby="r-head">
+        <li><a class="r-tile" href="#roles" data-role="t-own">
+          <span class="r-ic"><svg class="icon"><use href="#i-car"/></svg></span>
+          <b>Автовладельцам</b>
+          <small>Проверенные студии рядом, отклики с ценой, кэшбэк</small>
+          <span class="go">Подробнее <svg class="icon"><use href="#i-arrow"/></svg></span>
+        </a></li>
+        <li><a class="r-tile" href="#roles" data-role="t-biz">
+          <span class="r-ic"><svg class="icon"><use href="#i-store"/></svg></span>
+          <b>Руководителям студий</b>
+          <small>Мастера, клиенты и закупки в одном кабинете</small>
+          <span class="go">Подробнее <svg class="icon"><use href="#i-arrow"/></svg></span>
+        </a></li>
+        <li><a class="r-tile" href="#roles" data-role="t-pro">
+          <span class="r-ic"><svg class="icon"><use href="#i-wrench"/></svg></span>
+          <b>Мастерам и специалистам</b>
+          <small>Вакансии, смены с оплатой в тот же день, заказы</small>
+          <span class="go">Подробнее <svg class="icon"><use href="#i-arrow"/></svg></span>
+        </a></li>
+        <li><a class="r-tile" href="#roles" data-role="t-sup">
+          <span class="r-ic"><svg class="icon"><use href="#i-box"/></svg></span>
+          <b>Поставщикам</b>
+          <small>Прямые запросы студий и оптовые партии</small>
+          <span class="go">Подробнее <svg class="icon"><use href="#i-arrow"/></svg></span>
+        </a></li>
+      </ul>
     </div>
   </section>
 
-  <!-- 2. Роль → действие: любой сценарий за два клика -->
+  <!-- 2. Раздел → действие: любой сценарий за два клика -->
   <section class="roles" id="roles">
     <div class="wrap">
       <div class="head">
         <div>
-          <p class="kicker">Для кого</p>
-          <h2 class="h2">Выберите, кто вы</h2>
+          <p class="kicker">Возможности</p>
+          <h2 class="h2">Что можно сделать на платформе</h2>
         </div>
-        <p class="sub">Под каждой ролью собраны действия, ради которых приходят на платформу. Любое открывается одним нажатием.</p>
+        <p class="sub">Главные действия для каждого участника, любое открывается одним нажатием.</p>
       </div>
 
-      <div class="tabs" role="tablist" aria-label="Роль на платформе">
-        <button class="tab" role="tab" id="t-own" aria-controls="p-own" aria-selected="true">Автовладелец</button>
-        <button class="tab" role="tab" id="t-biz" aria-controls="p-biz" aria-selected="false" tabindex="-1">Руководитель студии</button>
-        <button class="tab" role="tab" id="t-pro" aria-controls="p-pro" aria-selected="false" tabindex="-1">Специалист</button>
-        <button class="tab" role="tab" id="t-sup" aria-controls="p-sup" aria-selected="false" tabindex="-1">Поставщик</button>
+      <div class="tabs" role="tablist" aria-label="Разделы для участников">
+        <button class="tab" role="tab" id="t-own" aria-controls="p-own" aria-selected="true">Автовладельцам</button>
+        <button class="tab" role="tab" id="t-biz" aria-controls="p-biz" aria-selected="false" tabindex="-1">Руководителям студий</button>
+        <button class="tab" role="tab" id="t-pro" aria-controls="p-pro" aria-selected="false" tabindex="-1">Специалистам</button>
+        <button class="tab" role="tab" id="t-sup" aria-controls="p-sup" aria-selected="false" tabindex="-1">Поставщикам</button>
       </div>
 
       <div class="panel" role="tabpanel" id="p-own" aria-labelledby="t-own">
@@ -523,6 +544,10 @@ section{padding:clamp(64px,8vw,104px) 0}
       var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
       if(d){e.preventDefault();select(tabs[(i+d+tabs.length)%tabs.length],true)}
     });
+  });
+  // Плитки первого экрана открывают нужную вкладку
+  document.querySelectorAll('[data-role]').forEach(function(a){
+    a.addEventListener('click',function(){select(document.getElementById(a.dataset.role))});
   });
 })();
 </script>
