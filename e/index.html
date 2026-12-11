@@ -66,16 +66,38 @@ ul{margin:0;padding:0;list-style:none}
 .top-in{width:min(1160px,calc(100% - 64px));margin:0 auto;height:64px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .logo{display:flex;align-items:center;gap:8px;font:700 22px/1 var(--font);color:#e51414;letter-spacing:.01em}
 .logo img{width:26px;height:26px}
-.nav{display:flex;align-items:center;gap:4px}
-.nav a{padding:8px 12px;border-radius:8px;font-size:14px;font-weight:500;color:var(--text-2);transition:color .15s var(--ease),background .15s var(--ease)}
-.nav a:hover{color:var(--text);background:var(--fill)}
+.nav{display:flex;align-items:center;gap:2px;margin-right:auto}
+.dd{position:relative}
+.dd-btn{display:inline-flex;align-items:center;gap:4px;height:64px;padding:0 10px;font-size:14px;font-weight:500;color:var(--text-2);border-bottom:2px solid transparent;transition:color .15s var(--ease),border-color .15s var(--ease)}
+.dd-btn .icon{width:14px;height:14px;color:var(--text-3);transition:transform .15s var(--ease)}
+.dd-btn:hover,.dd-btn[aria-expanded="true"]{color:var(--text)}
+.dd-btn[aria-expanded="true"]{border-bottom-color:var(--primary)}
+.dd-btn[aria-expanded="true"] .icon{transform:rotate(180deg)}
+.dd-menu{position:absolute;top:calc(100% - 6px);left:0;z-index:40;width:max-content;min-width:240px;padding:4px;border-radius:12px;background:var(--surface-2);box-shadow:0 12px 32px rgba(0,0,0,.32),0 0 0 1px var(--line-2)}
+.dd-menu a,.dg-list a{display:flex;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:8px;font-size:15px;line-height:1.35;color:var(--text);transition:background .15s var(--ease)}
+.dd-menu a:hover,.dg-list a:hover{background:var(--fill)}
+.dd-menu .icon,.dg-list .icon{color:var(--text-3);margin-top:1px}
+.dd-menu small,.dg-list small{display:block;font-size:12px;color:var(--text-3)}
 .top-acts{display:flex;align-items:center;gap:8px}
+.btn.login{background:var(--fill);box-shadow:inset 0 0 0 1px var(--line-2)}
+.btn.login:hover{background:var(--fill-2)}
 .burger{display:none}
-.drawer{display:none;border-top:1px solid var(--line);background:var(--surface)}
-.drawer.open{display:block}
-.drawer-in{width:calc(100% - 32px);margin:0 auto;padding:12px 0 16px;display:grid;gap:4px}
-.drawer-in a{padding:12px;border-radius:10px;font-size:15px;font-weight:500}
-.drawer-in a:hover{background:var(--fill)}
+.drawer{position:fixed;inset:0;z-index:50;overflow-y:auto;background:var(--bg)}
+.drawer-in{width:calc(100% - 32px);margin:0 auto;padding:0 0 32px}
+.drawer-top{display:flex;align-items:center;justify-content:space-between;height:56px;margin-bottom:8px}
+.drawer-auth{display:grid;gap:8px;margin-bottom:12px}
+.drawer-auth .btn{min-height:44px}
+.dg{border-bottom:1px solid var(--line)}
+.dg summary{display:flex;align-items:center;gap:12px;min-height:56px;font-size:20px;font-weight:600;cursor:pointer;list-style:none}
+.dg summary::-webkit-details-marker{display:none}
+.dg summary>.icon{color:var(--text-3)}
+.dg .dg-chev{margin-left:auto;transition:transform .15s var(--ease)}
+.dg[open] .dg-chev{transform:rotate(180deg)}
+.dg-list{display:grid;gap:2px;padding:0 0 12px}
+.dg-list a{min-height:44px;align-items:center}
+.dg-link{display:flex;align-items:center;gap:12px;min-height:56px;font-size:20px;font-weight:600}
+.dg-link .icon{color:var(--text-3)}
+body.menu-open{overflow:hidden}
 
 /* ===== Общие ===== */
 section{padding:clamp(64px,8vw,104px) 0}
@@ -171,9 +193,13 @@ section{padding:clamp(64px,8vw,104px) 0}
 .f-col a{color:var(--text-2)}
 .f-col a:hover,.f-contacts a:hover{color:var(--text)}
 
-@media (max-width:960px){
+@media (max-width:1100px){
   .nav{display:none}
+  .top-in{justify-content:space-between}
   .burger{display:inline-flex}
+  .btn.login{display:none}
+}
+@media (max-width:960px){
   .hero-top{grid-template-columns:minmax(0,1fr)}
   .hero-art{display:none}
     .panel,.why{grid-template-columns:minmax(0,1fr)}
@@ -220,38 +246,60 @@ section{padding:clamp(64px,8vw,104px) 0}
   <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 17H3v-5l2-5h14l2 5v5h-2"/><path d="M3 12h18"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/><path d="M9.5 17h5"/></symbol>
   <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 10v10h16V10"/><path d="M3 4h18l-1.5 6h-15z"/><path d="M10 20v-5h4v5"/></symbol>
   <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-3-3 8-8"/><path d="M14.7 6.3L10 11 4 5l2-2 6 6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="i-login" viewBox="0 0 24 24"><path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4"/><path d="M10 8l4 4-4 4M14 12H4"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+  <symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></symbol>
+  <symbol id="i-news" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h6M7 13h10M7 16h7"/></symbol>
   <symbol id="i-percent" viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></symbol>
 </svg>
 
 <a class="sr-only" href="#app">Перейти к содержимому</a>
 
-<!-- Шапка без изменений: те же пункты и кнопки, что на прототипе -->
+<!-- Шапка как на внутренних страницах прототипа (лента): 5 выпадающих разделов -->
 <header class="top">
   <div class="top-in">
     <a class="logo" href="./"><img src="img/logo.png" alt="" width="26" height="26"><span>СОУС</span></a>
     <nav class="nav" aria-label="Разделы платформы">
-      <a href="https://shmemka.github.io/sous/sous-map/">Карты</a>
-      <a href="https://shmemka.github.io/sous/vacancies/">Вакансии</a>
-      <a href="https://shmemka.github.io/sous/suppliers/">Закупки</a>
-      <a href="https://shmemka.github.io/sous/calculator/">Калькулятор</a>
-      <a href="https://shmemka.github.io/sous/feed/">Сообщество</a>
+      <div class="dd"><button type="button" class="dd-btn" aria-expanded="false" aria-controls="m-work">Работа<svg class="icon"><use href="#i-down"/></svg></button>
+        <div class="dd-menu" id="m-work" role="menu" hidden><a role="menuitem" href="https://shmemka.github.io/sous/vacancies/"><svg class="icon"><use href="#i-brief"/></svg><span>Вакансии и работа</span></a><a role="menuitem" href="https://shmemka.github.io/sous/specialists/"><svg class="icon"><use href="#i-users"/></svg><span>Специалисты и резюме</span></a><a role="menuitem" href="https://shmemka.github.io/sous/gigs/"><svg class="icon"><use href="#i-clock"/></svg><span>Подработки и подмены</span></a></div></div>
+      <div class="dd"><button type="button" class="dd-btn" aria-expanded="false" aria-controls="m-own">Автовладельцам<svg class="icon"><use href="#i-down"/></svg></button>
+        <div class="dd-menu" id="m-own" role="menu" hidden><a role="menuitem" href="https://shmemka.github.io/sous/orders/"><svg class="icon"><use href="#i-send"/></svg><span>Заявки на услуги</span></a><a role="menuitem" href="https://shmemka.github.io/sous/promos/"><svg class="icon"><use href="#i-tag"/></svg><span>Акции и кэшбэк</span></a><a role="menuitem" href="https://shmemka.github.io/sous/companies/"><svg class="icon"><use href="#i-shield"/></svg><span>Мойки, детейлинг, сервисы</span></a><a role="menuitem" href="https://shmemka.github.io/sous/sous-map/"><svg class="icon"><use href="#i-pin"/></svg><span>СОУС Карты</span></a></div></div>
+      <div class="dd"><button type="button" class="dd-btn" aria-expanded="false" aria-controls="m-sup">Закупки и поставщики<svg class="icon"><use href="#i-down"/></svg></button>
+        <div class="dd-menu" id="m-sup" role="menu" hidden><a role="menuitem" href="https://shmemka.github.io/sous/supply-requests/"><svg class="icon"><use href="#i-doc"/></svg><span>Заявки на закупку<small>Запросы от бизнеса</small></span></a><a role="menuitem" href="https://shmemka.github.io/sous/suppliers/?tab=purchases"><svg class="icon"><use href="#i-box"/></svg><span>Коллективные закупки<small>Партии от поставщиков</small></span></a><a role="menuitem" href="https://shmemka.github.io/sous/suppliers/"><svg class="icon"><use href="#i-cart"/></svg><span>Поставщики и дистрибьюторы<small>Каталог и прайсы</small></span></a></div></div>
+      <div class="dd"><button type="button" class="dd-btn" aria-expanded="false" aria-controls="m-svc">Сервисы<svg class="icon"><use href="#i-down"/></svg></button>
+        <div class="dd-menu" id="m-svc" role="menu" hidden><a role="menuitem" href="https://shmemka.github.io/sous/calculator/"><svg class="icon"><use href="#i-calc"/></svg><span>Калькулятор расхода химии</span></a><a role="menuitem" href="https://shmemka.github.io/sous/analytics/"><svg class="icon"><use href="#i-chart"/></svg><span>Аналитика для бизнеса</span></a></div></div>
+      <div class="dd"><button type="button" class="dd-btn" aria-expanded="false" aria-controls="m-com">Сообщество<svg class="icon"><use href="#i-down"/></svg></button>
+        <div class="dd-menu" id="m-com" role="menu" hidden><a role="menuitem" href="https://shmemka.github.io/sous/feed/"><svg class="icon"><use href="#i-news"/></svg><span>Лента новостей</span></a><a role="menuitem" href="https://shmemka.github.io/sous/chats/"><svg class="icon"><use href="#i-chat"/></svg><span>Чаты и общение</span></a><a role="menuitem" href="https://shmemka.github.io/sous/blacklist/"><svg class="icon"><use href="#i-ban"/></svg><span>Чёрные списки</span></a><a role="menuitem" href="https://shmemka.github.io/sous/training/"><svg class="icon"><use href="#i-cap"/></svg><span>Учебный центр</span></a><a role="menuitem" href="https://shmemka.github.io/sous/events/"><svg class="icon"><use href="#i-cal"/></svg><span>Мероприятия и события</span></a></div></div>
     </nav>
     <div class="top-acts">
+      <a class="btn sm ghost icon-only" href="https://shmemka.github.io/sous/sous-map/" aria-label="СОУС Карты" title="СОУС Карты"><svg class="icon"><use href="#i-pin"/></svg></a>
       <button type="button" class="btn sm ghost icon-only" id="theme-btn" aria-label="Сменить тему" title="Сменить тему"><svg class="icon"><use href="#i-moon"/></svg></button>
-      <a class="btn sm primary" href="https://shmemka.github.io/sous/login/">Войти</a>
+      <a class="btn sm login" href="https://shmemka.github.io/sous/login/"><svg class="icon"><use href="#i-login"/></svg>Войти</a>
       <button type="button" class="btn sm ghost icon-only burger" id="burger-btn" aria-label="Меню" aria-expanded="false" aria-controls="drawer"><svg class="icon"><use href="#i-menu"/></svg></button>
     </div>
   </div>
-  <nav class="drawer" id="drawer" aria-label="Мобильное меню">
-    <div class="drawer-in">
-      <a href="https://shmemka.github.io/sous/sous-map/">Карты</a>
-      <a href="https://shmemka.github.io/sous/vacancies/">Вакансии</a>
-      <a href="https://shmemka.github.io/sous/suppliers/">Закупки</a>
-      <a href="https://shmemka.github.io/sous/calculator/">Калькулятор</a>
-      <a href="https://shmemka.github.io/sous/feed/">Сообщество</a>
-    </div>
-  </nav>
 </header>
+  <div class="drawer" id="drawer" hidden role="dialog" aria-modal="true" aria-label="Меню">
+    <div class="drawer-in">
+      <div class="drawer-top"><a class="logo" href="./"><img src="img/logo.png" alt="" width="26" height="26"><span>СОУС</span></a><button type="button" class="btn sm ghost icon-only" id="drawer-close" aria-label="Закрыть меню"><svg class="icon"><use href="#i-x"/></svg></button></div>
+      <div class="drawer-auth"><a class="btn" href="https://shmemka.github.io/sous/login/">Войти</a><a class="btn primary" href="https://shmemka.github.io/sous/login/#/register">Регистрация</a></div>
+      <nav aria-label="Мобильное меню">
+        <details class="dg"><summary><svg class="icon"><use href="#i-brief"/></svg>Работа<svg class="icon dg-chev"><use href="#i-down"/></svg></summary><div class="dg-list"><a href="https://shmemka.github.io/sous/vacancies/"><svg class="icon"><use href="#i-brief"/></svg><span>Вакансии и работа</span></a><a href="https://shmemka.github.io/sous/specialists/"><svg class="icon"><use href="#i-users"/></svg><span>Специалисты и резюме</span></a><a href="https://shmemka.github.io/sous/gigs/"><svg class="icon"><use href="#i-clock"/></svg><span>Подработки и подмены</span></a></div></details>
+        <details class="dg"><summary><svg class="icon"><use href="#i-car"/></svg>Автовладельцам<svg class="icon dg-chev"><use href="#i-down"/></svg></summary><div class="dg-list"><a href="https://shmemka.github.io/sous/orders/"><svg class="icon"><use href="#i-send"/></svg><span>Заявки на услуги</span></a><a href="https://shmemka.github.io/sous/promos/"><svg class="icon"><use href="#i-tag"/></svg><span>Акции и кэшбэк</span></a><a href="https://shmemka.github.io/sous/companies/"><svg class="icon"><use href="#i-shield"/></svg><span>Мойки, детейлинг, сервисы</span></a><a href="https://shmemka.github.io/sous/sous-map/"><svg class="icon"><use href="#i-pin"/></svg><span>СОУС Карты</span></a></div></details>
+        <details class="dg"><summary><svg class="icon"><use href="#i-box"/></svg>Закупки и поставщики<svg class="icon dg-chev"><use href="#i-down"/></svg></summary><div class="dg-list"><a href="https://shmemka.github.io/sous/supply-requests/"><svg class="icon"><use href="#i-doc"/></svg><span>Заявки на закупку<small>Запросы от бизнеса</small></span></a><a href="https://shmemka.github.io/sous/suppliers/?tab=purchases"><svg class="icon"><use href="#i-box"/></svg><span>Коллективные закупки<small>Партии от поставщиков</small></span></a><a href="https://shmemka.github.io/sous/suppliers/"><svg class="icon"><use href="#i-cart"/></svg><span>Поставщики и дистрибьюторы<small>Каталог и прайсы</small></span></a></div></details>
+        <details class="dg"><summary><svg class="icon"><use href="#i-layers"/></svg>Сервисы<svg class="icon dg-chev"><use href="#i-down"/></svg></summary><div class="dg-list"><a href="https://shmemka.github.io/sous/calculator/"><svg class="icon"><use href="#i-calc"/></svg><span>Калькулятор расхода химии</span></a><a href="https://shmemka.github.io/sous/analytics/"><svg class="icon"><use href="#i-chart"/></svg><span>Аналитика для бизнеса</span></a></div></details>
+        <details class="dg"><summary><svg class="icon"><use href="#i-chat"/></svg>Сообщество<svg class="icon dg-chev"><use href="#i-down"/></svg></summary><div class="dg-list"><a href="https://shmemka.github.io/sous/feed/"><svg class="icon"><use href="#i-news"/></svg><span>Лента новостей</span></a><a href="https://shmemka.github.io/sous/chats/"><svg class="icon"><use href="#i-chat"/></svg><span>Чаты и общение</span></a><a href="https://shmemka.github.io/sous/blacklist/"><svg class="icon"><use href="#i-ban"/></svg><span>Чёрные списки</span></a><a href="https://shmemka.github.io/sous/training/"><svg class="icon"><use href="#i-cap"/></svg><span>Учебный центр</span></a><a href="https://shmemka.github.io/sous/events/"><svg class="icon"><use href="#i-cal"/></svg><span>Мероприятия и события</span></a></div></details>
+        <details class="dg"><summary><svg class="icon"><use href="#i-plus"/></svg>Быстрое размещение<svg class="icon dg-chev"><use href="#i-down"/></svg></summary><div class="dg-list"><a href="https://shmemka.github.io/sous/vacancies/#/new"><svg class="icon"><use href="#i-brief"/></svg><span>Создать вакансию</span></a><a href="https://shmemka.github.io/sous/gigs/#/new"><svg class="icon"><use href="#i-clock"/></svg><span>Разместить подработку</span></a><a href="https://shmemka.github.io/sous/resume/#/new"><svg class="icon"><use href="#i-doc"/></svg><span>Создать резюме</span></a><a href="https://shmemka.github.io/sous/orders/#/new"><svg class="icon"><use href="#i-send"/></svg><span>Создать заявку на услугу</span></a><a href="https://shmemka.github.io/sous/supply-requests/#/new"><svg class="icon"><use href="#i-cart"/></svg><span>Запросить товар</span></a><a href="https://shmemka.github.io/sous/purchases/#/new"><svg class="icon"><use href="#i-box"/></svg><span>Предложить партию</span></a><a href="https://shmemka.github.io/sous/promos/#/new"><svg class="icon"><use href="#i-tag"/></svg><span>Создать акцию</span></a></div></details>
+        <details class="dg"><summary><svg class="icon"><use href="#i-info"/></svg>Информация<svg class="icon dg-chev"><use href="#i-down"/></svg></summary><div class="dg-list"><a href="https://shmemka.github.io/sous/contacts/"><span>Контакты</span></a><a href="https://shmemka.github.io/sous/terms/"><span>Оферта</span></a><a href="https://shmemka.github.io/sous/privacy/"><span>Приватность</span></a><a href="https://shmemka.github.io/sous/consent/"><span>Согласие на данные</span></a></div></details>
+        <a class="dg-link" href="https://shmemka.github.io/sous/sous-map/"><svg class="icon"><use href="#i-pin"/></svg>СОУС Карты</a>
+      </nav>
+    </div>
+  </div>
 
 <main id="app" tabindex="-1">
   <!-- 1. Что это за платформа и действия для каждого участника -->
@@ -461,10 +509,25 @@ section{padding:clamp(64px,8vw,104px) 0}
     document.documentElement.dataset.theme=next;
     try{localStorage.setItem('sous-design-theme',next)}catch(e){}
   });
+  // Мобильное меню на весь экран
   var burger=document.getElementById('burger-btn'),drawer=document.getElementById('drawer');
-  document.addEventListener('click',function(e){
-    if(e.target.closest('#burger-btn')){burger.setAttribute('aria-expanded',drawer.classList.toggle('open'))}
-    else if(!e.target.closest('#drawer')&&drawer.classList.contains('open')){drawer.classList.remove('open');burger.setAttribute('aria-expanded','false')}
+  function setDrawer(open){drawer.hidden=!open;burger.setAttribute('aria-expanded',open);document.body.classList.toggle('menu-open',open);if(open)document.getElementById('drawer-close').focus();else burger.focus()}
+  burger.addEventListener('click',function(){setDrawer(true)});
+  document.getElementById('drawer-close').addEventListener('click',function(){setDrawer(false)});
+  // Выпадающие разделы шапки
+  var dds=[].slice.call(document.querySelectorAll('.dd-btn'));
+  function closeAll(except){dds.forEach(function(b){if(b!==except){b.setAttribute('aria-expanded','false');document.getElementById(b.getAttribute('aria-controls')).hidden=true}})}
+  dds.forEach(function(b){
+    b.addEventListener('click',function(){
+      var open=b.getAttribute('aria-expanded')!=='true';closeAll(b);
+      b.setAttribute('aria-expanded',open);document.getElementById(b.getAttribute('aria-controls')).hidden=!open;
+    });
+  });
+  document.addEventListener('click',function(e){if(!e.target.closest('.dd'))closeAll()});
+  document.addEventListener('keydown',function(e){
+    if(e.key!=='Escape')return;
+    if(!drawer.hidden){setDrawer(false);return}
+    var o=dds.filter(function(b){return b.getAttribute('aria-expanded')==='true'})[0];if(o){closeAll();o.focus()}
   });
   // Вкладки ролей: клик и стрелки
   var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
