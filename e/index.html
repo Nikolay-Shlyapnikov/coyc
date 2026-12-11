@@ -112,7 +112,7 @@ section{padding:clamp(64px,8vw,104px) 0}
 .hero{position:relative;overflow:clip;background:var(--bg);color:var(--text);padding:clamp(40px,5vw,72px) 0 clamp(48px,6vw,80px)}
 .hero-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:32px;align-items:center}
 .hero-copy{position:relative;z-index:2}
-.hero-art{position:relative;margin:-24px -40px -24px 0;aspect-ratio:1022/651;-webkit-mask-image:radial-gradient(75% 80% at 60% 50%,#000 45%,transparent 100%);mask-image:radial-gradient(75% 80% at 60% 50%,#000 45%,transparent 100%)}
+.hero-art{position:relative;margin:-24px -40px -24px 0;aspect-ratio:1022/651;--fade:radial-gradient(75% 80% at 60% 50%,#000 45%,transparent 100%),linear-gradient(90deg,transparent,#000 22%,#000 88%,transparent),linear-gradient(180deg,transparent,#000 14%,#000 86%,transparent);-webkit-mask-image:var(--fade);mask-image:var(--fade);-webkit-mask-composite:source-in;mask-composite:intersect}
 .hero-art img{display:block;width:100%;height:100%;object-fit:cover}
 /* Рисунки: светлая версия для светлой темы */
 .art-light,html[data-theme="light"] .art-dark{display:none!important}
@@ -182,7 +182,7 @@ html[data-theme="light"] .art-light{display:block!important}
 .manifest summary .icon,.qa summary .icon{color:var(--text-3);transition:transform .15s var(--ease)}
 .manifest[open] summary .icon,.qa details[open] summary .icon{transform:rotate(180deg)}
 .m-body{display:grid;gap:10px;padding:0 18px 18px;font-size:15px;color:var(--text-2)}
-.trust-art{-webkit-mask-image:radial-gradient(75% 75% at 50% 50%,#000 50%,transparent 100%);mask-image:radial-gradient(75% 75% at 50% 50%,#000 50%,transparent 100%)}
+.trust-art{--fade:radial-gradient(75% 75% at 50% 50%,#000 50%,transparent 100%),linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent),linear-gradient(180deg,transparent,#000 14%,#000 86%,transparent);-webkit-mask-image:var(--fade);mask-image:var(--fade);-webkit-mask-composite:source-in;mask-composite:intersect}
 .trust-art img{display:block;width:100%;height:auto}
 
 /* ===== Отзывы ===== */
@@ -367,7 +367,7 @@ html[data-theme="light"] .art-light{display:block!important}
           <h1>Платформа для <span>автомоек, детейлинга</span> и&nbsp;автосервисов</h1>
           <p class="lead">Объединяет автовладельцев, студии, мастеров, поставщиков и партнёров. Заявки на услуги, работа, закупки и проверенные компании в одном месте.</p>
         </div>
-        <div class="hero-art" aria-hidden="true"><img class="art-dark" src="img/hero-roles.webp" width="1022" height="651" fetchpriority="high" alt=""><img class="art-light" src="img/hero-roles-light.webp?v=3" width="1022" height="651" loading="lazy" alt=""></div>
+        <div class="hero-art" aria-hidden="true"><img class="art-dark" src="img/hero-roles.webp" width="1022" height="651" fetchpriority="high" alt=""><img class="art-light" src="img/hero-roles-light.webp?v=4" width="1022" height="651" loading="lazy" alt=""></div>
       </div>
 
       <div class="roles" id="roles">
@@ -567,7 +567,7 @@ html[data-theme="light"] .art-light{display:block!important}
           </div>
         </details>
       </div>
-      <div class="trust-art" aria-hidden="true"><img class="art-dark" src="img/trust.webp" alt="" width="1020" height="635" loading="lazy"><img class="art-light" src="img/trust-light.webp?v=3" alt="" width="1020" height="635" loading="lazy"></div>
+      <div class="trust-art" aria-hidden="true"><img class="art-dark" src="img/trust.webp" alt="" width="1020" height="635" loading="lazy"><img class="art-light" src="img/trust-light.webp?v=4" alt="" width="1020" height="635" loading="lazy"></div>
     </div>
   </section>
 
