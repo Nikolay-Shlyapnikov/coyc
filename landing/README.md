@@ -27,9 +27,10 @@ src/
 │   ├── layout.tsx            # шрифты, метаданные, Метрика
 │   ├── page.tsx              # порядок блоков
 │   ├── globals.css           # токены (@theme) и базовые стили
-│   └── _components/          # блоки в порядке страницы: Hero, HowItWorks,
-│                             # Perks, Purchases, DirectRequest, WhyUs, Faq,
-│                             # ClosingCta; плюс MobileBar
+│   └── _components/          # 11 блоков заказчика по порядку: Hero (1),
+│                             # HowItWorks (2), Perks (3–5), Purchases (6),
+│                             # DirectRequest (7), WhyUs (8–10), Faq,
+│                             # ClosingCta (11); плюс MobileBar
 ├── components/
 │   ├── ui/                   # Button, Accordion, Badge (API как в UI-ките платформы)
 │   ├── layout/               # Header, Footer
@@ -74,18 +75,15 @@ src/
 | Цель                 | Кнопка                                             |
 | -------------------- | -------------------------------------------------- |
 | `cta_header_order`   | Шапка: «Подобрать исполнителя»                     |
-| `cta_hero_order`     | Первый экран: «Заказать подбор исполнителя»        |
-| `cta_hero_verify`    | Первый экран: «Проверенные компании»               |
-| `cta_hero_promo`     | Первый экран: «Акции рядом»                        |
-| `cta_hero_concierge` | Первый экран: «Напишите консьержу»                 |
-| `cta_concierge`      | Консьерж: «Поручить подбор консьержу»              |
-| `cta_promo_near`     | Выгоды: «Показать акции рядом»                     |
-| `cta_bonus_choice`   | Выгоды: «Выбрать мой бонус»                        |
-| `cta_points`         | Выгоды: «Начать копить баллы»                      |
-| `cta_purchases`      | Закупки: «Смотреть каталог закупок»                |
-| `cta_direct_request` | Прямые заявки: «Опубликовать заявку»               |
-| `cta_verify`         | Почему мы: «Проверить исполнителя»                 |
-| `cta_final_register` | Итог: «Получить подбор и защиту»                   |
+| `cta_hero_order`     | Блок 1: «Заказать услугу подбор исполнителя»       |
+| `cta_concierge`      | Блок 2: «Поручить подбор консьержу»                |
+| `cta_promo_near`     | Блок 3: «Показать акции рядом»                     |
+| `cta_bonus_choice`   | Блок 4: «Выбрать мой бонус»                        |
+| `cta_points`         | Блок 5: «Начать копить баллы»                      |
+| `cta_purchases`      | Блок 6: «Смотреть каталог закупок»                 |
+| `cta_direct_request` | Блок 7: «Опубликовать заявку»                      |
+| `cta_verify`         | Блок 9: «Проверить исполнителя»                    |
+| `cta_final_register` | Блок 11: «Получить подбор и защиту»                |
 | `cta_mobile_order`   | Нижняя панель на телефоне: «Подобрать исполнителя» |
 | `cta_mobile_contact` | Нижняя панель на телефоне: консьерж                |
 

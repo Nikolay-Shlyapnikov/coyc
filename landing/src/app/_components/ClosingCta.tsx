@@ -4,7 +4,7 @@ import { Icon } from "@/components/Icon";
 import { PlatformLink } from "@/components/PlatformLink";
 import { closingContent } from "@/lib/content";
 
-/** §7 — Финальный призыв на жёлтом фоне. */
+/** Блок 11 — итог на жёлтом фоне: четыре пункта, вывод и кнопка регистрации. */
 export function ClosingCta() {
   const c = closingContent;
 
@@ -12,8 +12,7 @@ export function ClosingCta() {
     <section data-section="closing" className="pb-16 md:pb-24">
       <div className="container-page">
         <div className="relative overflow-hidden rounded-[32px] bg-primary-500 px-12 py-16 text-center text-on-primary max-sm:px-5 max-sm:py-12">
-          <h2 className="section-title mx-auto max-w-[860px]">{c.title}</h2>
-          <ul className="mt-8 flex flex-wrap justify-center gap-2">
+          <ul className="flex flex-wrap justify-center gap-2">
             {c.ticks.map((tick) => (
               <li
                 key={tick.label}
@@ -24,6 +23,7 @@ export function ClosingCta() {
               </li>
             ))}
           </ul>
+          <h2 className="section-title mx-auto mt-8 max-w-[860px]">{c.title}</h2>
           <PlatformLink
             path={c.action.path}
             goal={c.action.goal}

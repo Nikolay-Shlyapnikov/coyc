@@ -5,43 +5,43 @@ import { PlatformLink } from "@/components/PlatformLink";
 import { Badge } from "@/components/ui";
 import { perksContent } from "@/lib/content";
 
-/** §3 — Выгоды: акции рядом, бонус на выбор, баллы. Иллюстрация-кошелёк условная. */
+/** Блоки 3–5 — акции рядом, выгода на выбор, бонусы. Иллюстрация-кошелёк условная. */
 export function Perks() {
   const c = perksContent;
 
   return (
-    <section id="perks" data-section="perks" className="section-y">
-      <div className="container-page grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
-        <div>
-          <Badge>{c.badge}</Badge>
-          <h2 className="section-title">{c.title}</h2>
-
-          <ul className="mt-9 grid gap-5">
-            {c.items.map((item) => (
-              <li key={item.title} className="flex gap-4">
-                <span className="grid size-12 shrink-0 place-items-center rounded-[14px] bg-surface text-primary-500">
-                  <Icon name={item.icon} size={22} />
-                </span>
-                <div>
-                  <b className="font-semibold">{item.title}</b>
-                  <p className="text-base text-subtle">{item.text}</p>
-                  {"action" in item && (
-                    <PlatformLink
-                      path={item.action.path}
-                      goal={item.action.goal}
-                      className="mt-1 inline-flex min-h-11 items-center gap-1.5 font-semibold text-primary-500 transition-colors hover:text-primary-400"
-                    >
-                      {item.action.label}
-                      <ArrowRight size={18} aria-hidden="true" />
-                    </PlatformLink>
-                  )}
-                </div>
-              </li>
-            ))}
-          </ul>
+    <section id="perks" data-section="perks" className="pb-16 md:pb-24">
+      <div className="container-page grid items-start gap-12 lg:grid-cols-[1.1fr_0.9fr]">
+        <div className="grid gap-12">
+          {c.items.map((item) => (
+            <article key={item.badge} className="flex gap-5 max-sm:flex-col max-sm:gap-4">
+              <span className="grid size-14 shrink-0 place-items-center rounded-[16px] bg-surface text-primary-500">
+                <Icon name={item.icon} size={26} />
+              </span>
+              <div>
+                <Badge>{item.badge}</Badge>
+                <h2 className="text-[clamp(24px,2.6vw,32px)] leading-[1.15]">{item.title}</h2>
+                {item.paragraphs.map((text) => (
+                  <p key={text} className="mt-3 text-[17px] text-subtle">
+                    {text}
+                  </p>
+                ))}
+                <PlatformLink
+                  path={item.action.path}
+                  goal={item.action.goal}
+                  className="mt-3 inline-flex min-h-11 items-center gap-1.5 font-semibold text-primary-500 transition-colors hover:text-primary-400"
+                >
+                  {item.action.label}
+                  <ArrowRight size={18} aria-hidden="true" />
+                </PlatformLink>
+              </div>
+            </article>
+          ))}
         </div>
 
-        <Wallet />
+        <div className="lg:sticky lg:top-[calc(var(--header-h)+24px)]">
+          <Wallet />
+        </div>
       </div>
     </section>
   );

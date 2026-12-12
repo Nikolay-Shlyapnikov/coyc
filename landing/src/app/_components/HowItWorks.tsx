@@ -1,44 +1,39 @@
 import { ArrowRight } from "lucide-react";
 
+import { Icon } from "@/components/Icon";
 import { PlatformLink } from "@/components/PlatformLink";
 import { Badge, Button } from "@/components/ui";
 import { howContent } from "@/lib/content";
 
-/** §2 — Консьерж-сервис: 4 шага и кнопка «Поручить подбор консьержу». */
+/** Блок 2 — консьерж-сервис: два пункта из текста заказчика и кнопка. */
 export function HowItWorks() {
   const c = howContent;
 
   return (
-    <section id="how" data-section="how" className="section-y">
+    <section id="how" data-section="how" className="pb-16 md:pb-24">
       <div className="container-page">
-        <div className="text-center">
-          <Badge>{c.badge}</Badge>
-          <h2 className="section-title">{c.title}</h2>
-          <p className="lead mx-auto">{c.lead}</p>
-        </div>
+        <div className="grid items-center gap-10 rounded-[28px] bg-surface p-12 max-md:p-7 lg:grid-cols-[1fr_1.1fr]">
+          <div>
+            <Badge>{c.badge}</Badge>
+            <h2 className="section-title">{c.title}</h2>
+            <Button asChild size="lg" className="mt-9 max-sm:w-full">
+              <PlatformLink path={c.action.path} goal={c.action.goal}>
+                {c.action.label}
+                <ArrowRight size={20} aria-hidden="true" />
+              </PlatformLink>
+            </Button>
+          </div>
 
-        <ol className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {c.steps.map((step, i) => (
-            <li key={step.title} className="rounded-[var(--radius-card)] bg-surface p-7">
-              <span
-                aria-hidden="true"
-                className="grid size-10 place-items-center rounded-[12px] bg-surface-muted font-display text-[15px] font-bold text-primary-500"
-              >
-                {i + 1}
-              </span>
-              <h3 className="mt-5 text-[19px] leading-[1.2]">{step.title}</h3>
-              <p className="mt-2 text-base text-subtle">{step.text}</p>
-            </li>
-          ))}
-        </ol>
-
-        <div className="mt-10 flex justify-center">
-          <Button asChild size="lg" className="max-sm:w-full">
-            <PlatformLink path={c.action.path} goal={c.action.goal}>
-              {c.action.label}
-              <ArrowRight size={20} aria-hidden="true" />
-            </PlatformLink>
-          </Button>
+          <ul className="grid gap-3">
+            {c.points.map((point) => (
+              <li key={point.text} className="flex gap-4 rounded-[18px] bg-surface-muted p-6">
+                <span className="grid size-12 shrink-0 place-items-center rounded-[14px] bg-primary-500 text-on-primary">
+                  <Icon name={point.icon} size={22} />
+                </span>
+                <p className="self-center text-[17px]">{point.text}</p>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>

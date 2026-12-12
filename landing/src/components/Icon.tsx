@@ -3,11 +3,14 @@ import {
   Clock,
   Coins,
   Gift,
+  ListChecks,
   MapPin,
   Receipt,
   Scale,
   ShieldCheck,
   Tag,
+  UserCheck,
+  Users,
   type LucideIcon,
   type LucideProps,
 } from "lucide-react";
@@ -26,6 +29,9 @@ const icons = {
   scale: Scale,
   shield: ShieldCheck,
   tag: Tag,
+  userCheck: UserCheck,
+  list: ListChecks,
+  users: Users,
 } satisfies Record<string, LucideIcon>;
 
 export type IconName = keyof typeof icons;

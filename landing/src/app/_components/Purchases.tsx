@@ -4,15 +4,15 @@ import { PlatformLink } from "@/components/PlatformLink";
 import { Badge, Button } from "@/components/ui";
 import { purchasesContent } from "@/lib/content";
 
-/** §4 — Коллективные закупки (цены в иллюстрации условные). */
+/** Блок 6 — коллективные закупки (цены в иллюстрации условные). */
 export function Purchases() {
   const c = purchasesContent;
 
   return (
-    <section data-section="purchases" className="pb-16 md:pb-24">
+    <section id="purchases" data-section="purchases" className="pb-16 md:pb-24">
       <div className="container-page">
         <div className="grid items-center gap-10 rounded-[28px] bg-surface p-12 max-md:p-7 lg:grid-cols-2">
-          <div>
+          <div className="min-w-0">
             <Badge>{c.badge}</Badge>
             <h2 className="section-title">{c.title}</h2>
             <p className="lead">{c.lead}</p>

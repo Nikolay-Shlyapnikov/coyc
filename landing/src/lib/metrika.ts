@@ -8,9 +8,6 @@ import { env } from "./env";
 export const GOALS = {
   headerOrder: "cta_header_order",
   heroOrder: "cta_hero_order",
-  heroVerify: "cta_hero_verify",
-  heroPromo: "cta_hero_promo",
-  heroConcierge: "cta_hero_concierge",
   directRequest: "cta_direct_request",
   concierge: "cta_concierge",
   verify: "cta_verify",

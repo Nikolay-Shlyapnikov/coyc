@@ -58,6 +58,9 @@
     @apply font-display font-bold tracking-[-0.01em];
     line-height: 1.08;
     text-wrap: balance;
+    /* Длинные слова заказчика («дистрибьюторы») не вылезают за карточку на 320 px */
+    overflow-wrap: break-word;
+    hyphens: auto;
   }
 
   :focus-visible {
