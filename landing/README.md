@@ -27,7 +27,7 @@ src/
 │   ├── layout.tsx            # шрифты, метаданные, Метрика
 │   ├── page.tsx              # порядок блоков
 │   ├── globals.css           # токены (@theme) и базовые стили
-│   └── _components/          # 11 блоков заказчика по порядку: Hero (1),
+│   └── _components/          # 11 блоков из ТЗ по порядку: Hero (1),
 │                             # HowItWorks (2), Perks (3–5), Purchases (6),
 │                             # DirectRequest (7), WhyUs (8–10),
 │                             # ClosingCta (11); плюс MobileBar
