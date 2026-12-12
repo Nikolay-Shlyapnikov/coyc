@@ -9,7 +9,7 @@ export function DirectRequest() {
   const c = directContent;
 
   return (
-    <section data-section="direct" className="pb-16 md:pb-24">
+    <section id="direct" data-section="direct" className="pb-16 md:pb-24">
       <div className="container-page">
         <div className="flex flex-col items-stretch justify-between gap-6 rounded-[var(--radius-card)] border border-dashed border-surface-hover p-8 max-sm:p-6 md:flex-row md:items-center">
           <div>

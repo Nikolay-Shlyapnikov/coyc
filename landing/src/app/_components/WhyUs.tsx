@@ -15,6 +15,7 @@ export function WhyUs() {
         {c.items.map((item) => (
           <article
             key={item.badge}
+            id={item.id}
             className="flex min-w-0 flex-col rounded-[var(--radius-card)] bg-surface p-8 max-sm:p-6"
           >
             <span className="grid size-12 place-items-center rounded-[14px] bg-surface-muted text-primary-500">

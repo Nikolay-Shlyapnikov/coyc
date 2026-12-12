@@ -29,7 +29,7 @@ src/
 │   ├── globals.css           # токены (@theme) и базовые стили
 │   └── _components/          # 11 блоков заказчика по порядку: Hero (1),
 │                             # HowItWorks (2), Perks (3–5), Purchases (6),
-│                             # DirectRequest (7), WhyUs (8–10), Faq,
+│                             # DirectRequest (7), WhyUs (8–10),
 │                             # ClosingCta (11); плюс MobileBar
 ├── components/
 │   ├── ui/                   # Button, Accordion, Badge (API как в UI-ките платформы)

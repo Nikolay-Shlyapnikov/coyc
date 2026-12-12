@@ -3,7 +3,6 @@ import { Header } from "@/components/layout/Header";
 
 import { ClosingCta } from "./_components/ClosingCta";
 import { DirectRequest } from "./_components/DirectRequest";
-import { Faq } from "./_components/Faq";
 import { Hero } from "./_components/Hero";
 import { HowItWorks } from "./_components/HowItWorks";
 import { MobileBar } from "./_components/MobileBar";
@@ -26,7 +25,6 @@ export default function LandingPage() {
         <Purchases />
         <DirectRequest />
         <WhyUs />
-        <Faq />
         <ClosingCta />
       </main>
       <Footer />

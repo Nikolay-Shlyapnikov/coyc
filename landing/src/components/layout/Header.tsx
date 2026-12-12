@@ -6,6 +6,8 @@ import { buttonClasses } from "@/components/ui";
 import { cn } from "@/lib/cn";
 import { headerContent } from "@/lib/content";
 
+import { MobileMenu } from "./MobileMenu";
+
 export function Header() {
   const { nav, cta } = headerContent;
 
@@ -43,6 +45,8 @@ export function Header() {
         >
           {cta.label}
         </PlatformLink>
+
+        <MobileMenu />
       </div>
     </header>
   );

@@ -14,7 +14,11 @@ export function Perks() {
       <div className="container-page grid items-start gap-12 lg:grid-cols-[1.1fr_0.9fr]">
         <div className="grid gap-12">
           {c.items.map((item) => (
-            <article key={item.badge} className="flex gap-5 max-sm:flex-col max-sm:gap-4">
+            <article
+              key={item.badge}
+              id={item.id}
+              className="flex gap-5 max-sm:flex-col max-sm:gap-4"
+            >
               <span className="grid size-14 shrink-0 place-items-center rounded-[16px] bg-surface text-primary-500">
                 <Icon name={item.icon} size={26} />
               </span>
