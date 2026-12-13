@@ -143,9 +143,9 @@ export const perksContent = {
       action: { label: "Начать копить баллы", path: "/promos", goal: GOALS.points },
     },
   ],
-  /** Иллюстрация-кошелёк: схема без конкретных сумм. */
+  /** Иллюстрация-кошелёк: пример, без конкретных сумм. */
   wallet: {
-    caption: "Ваш баланс",
+    caption: "Пример баланса",
     points: "Баллы",
     pointsLabel: "с каждого заказа",
     cashback: { label: "Кешбэк", value: "через СБП" },
@@ -252,7 +252,7 @@ export const mobileBarContent = {
 
 export const footerContent = {
   about:
-    "ИП Рогоцкая Ирина Олеговна. Профессиональная платформа для индустрии автомоек, детейлинга и автосервисов в единой цифровой среде.",
+    "Подбираем проверенные автомойки, детейлинг и автосервисы рядом с домом или работой. С понятной ценой и гарантией.",
   social: {
     phone: { href: "tel:+79995212251", label: "Позвонить" },
     telegram: { href: "https://t.me/MasterSous", label: "Telegram" },
@@ -262,16 +262,13 @@ export const footerContent = {
       label: "MAX",
     },
   },
-  platformTitle: "Платформа",
+  platformTitle: "Клиентам",
   platformLinks: [
-    { label: "Лента и Дайджест", path: "/feed" },
-    { label: "Вакансии и Резюме", path: "/vacancies" },
-    { label: "Подработки", path: "/gigs" },
-    { label: "Заказы клиентов", path: "/orders" },
-    { label: "Сообщество", path: "/chats" },
-    { label: "Кешбеки и Акции", path: "/promos" },
-    { label: "Учебный центр", path: "/training" },
-    { label: "Поставщики и Партнёры", path: "/suppliers" },
+    { label: "Подобрать исполнителя", path: "/orders" },
+    { label: "Карта автомоек и детейлинга", path: "/sous-map" },
+    { label: "Акции и кешбэк", path: "/promos" },
+    { label: "Коллективные закупки", path: "/suppliers" },
+    { label: "Связаться с нами", path: "/contacts" },
   ],
   contactsTitle: "Контактная информация",
   phone: { href: "tel:+79995212251", label: "+7 (999) 521-22-51", note: "поддержка резидентов" },

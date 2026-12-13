@@ -18,6 +18,8 @@ export const GOALS = {
   finalRegister: "cta_final_register",
   mobileOrder: "cta_mobile_order",
   mobileContact: "cta_mobile_contact",
+  phoneClick: "click_phone",
+  messengerClick: "click_messenger",
 } as const;
 
 export type GoalId = (typeof GOALS)[keyof typeof GOALS];

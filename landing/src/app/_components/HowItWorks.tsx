@@ -16,7 +16,7 @@ export function HowItWorks() {
           <div>
             <Badge>{c.badge}</Badge>
             <h2 className="section-title">{c.title}</h2>
-            <Button asChild size="lg" className="mt-9 max-sm:w-full">
+            <Button asChild size="lg" variant="secondary" className="mt-9 max-sm:w-full">
               <PlatformLink path={c.action.path} goal={c.action.goal}>
                 {c.action.label}
                 <ArrowRight size={20} aria-hidden="true" />

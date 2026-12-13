@@ -3,7 +3,9 @@ import Image from "next/image";
 
 import logo from "@/assets/logo.png";
 import { PlatformLink } from "@/components/PlatformLink";
+import { TrackedLink } from "@/components/TrackedLink";
 import { footerContent } from "@/lib/content";
+import { GOALS } from "@/lib/metrika";
 
 import { ScrollTopLink } from "./ScrollTopLink";
 
@@ -12,7 +14,7 @@ const socialClass =
 
 const linkClass = "block py-1 text-subtle transition-colors hover:text-foreground";
 
-/** Подвал с реквизитами и ссылками coyc.pro. */
+/** Подвал: клиентские ссылки, контакты и реквизиты. Звонок и мессенджеры отправляют цели Метрики. */
 export function Footer() {
   const f = footerContent;
 
@@ -27,37 +29,41 @@ export function Footer() {
             </ScrollTopLink>
             <p className="mt-4 max-w-[360px]">{f.about}</p>
             <div className="mt-5 flex gap-2">
-              <a
+              <TrackedLink
+                goal={GOALS.phoneClick}
                 href={f.social.phone.href}
                 aria-label={f.social.phone.label}
                 className={socialClass}
               >
                 <Phone size={20} aria-hidden="true" />
-              </a>
-              <a
+              </TrackedLink>
+              <TrackedLink
+                goal={GOALS.messengerClick}
                 href={f.social.telegram.href}
                 rel="noopener"
                 aria-label={f.social.telegram.label}
                 className={socialClass}
               >
                 <Send size={20} aria-hidden="true" />
-              </a>
-              <a
+              </TrackedLink>
+              <TrackedLink
+                goal={GOALS.messengerClick}
                 href={f.social.vk.href}
                 rel="noopener"
                 aria-label={f.social.vk.label}
                 className={socialClass}
               >
                 VK
-              </a>
-              <a
+              </TrackedLink>
+              <TrackedLink
+                goal={GOALS.messengerClick}
                 href={f.social.max.href}
                 rel="noopener"
                 aria-label={f.social.max.label}
                 className={socialClass}
               >
                 MAX
-              </a>
+              </TrackedLink>
             </div>
           </div>
 
@@ -72,9 +78,13 @@ export function Footer() {
 
           <div>
             <h4 className="mb-3 text-[15px] font-semibold text-foreground">{f.contactsTitle}</h4>
-            <a href={f.phone.href} className={linkClass + " tabular-nums"}>
+            <TrackedLink
+              goal={GOALS.phoneClick}
+              href={f.phone.href}
+              className={linkClass + " tabular-nums"}
+            >
               {f.phone.label}
-            </a>
+            </TrackedLink>
             <p className="text-sm">{f.phone.note}</p>
             <a href={`mailto:${f.email}`} className={linkClass + " mt-2"}>
               {f.email}
