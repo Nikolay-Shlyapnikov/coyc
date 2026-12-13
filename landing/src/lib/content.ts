@@ -29,6 +29,7 @@ export const headerContent = {
   /** Якоря в шапке на компьютере. */
   nav: [
     { label: "Консьерж", href: "#how" },
+    { label: "Цены", href: "#prices" },
     { label: "Гарантии", href: "#why" },
     { label: "Выгоды", href: "#perks" },
     { label: "Прямые заявки", href: "#direct" },
@@ -37,6 +38,7 @@ export const headerContent = {
   /** Якоря в бургер-меню на телефоне и планшете: по блокам страницы. */
   menu: [
     { label: "Консьерж-сервис", href: "#how" },
+    { label: "Цены", href: "#prices" },
     { label: "Прозрачная цена и гарантия", href: "#guarantee" },
     { label: "Проверка исполнителей", href: "#verify" },
     { label: "Помощь в спорах", href: "#community" },
@@ -89,6 +91,31 @@ export const howContent = {
   action: { label: "Поручить подбор консьержу", path: "/contacts", goal: GOALS.concierge },
 } as const satisfies {
   points: readonly { icon: "userCheck" | "list"; text: string }[];
+  action: PlatformAction;
+  [key: string]: unknown;
+};
+
+// ============================================================================
+// Цены: ориентиры стоимости (добавлено по рекомендации для рекламы)
+// ============================================================================
+
+export const pricesContent = {
+  badge: "Цены",
+  title: "Сколько стоят услуги.",
+  items: [
+    { icon: "droplets", name: "Автомойка", price: "от 900 ₽" },
+    { icon: "spray", name: "Химчистка салона / Детейлинг", price: "от 2 000 ₽" },
+    { icon: "sparkles", name: "Полировка", price: "от 3 000 ₽" },
+    { icon: "film", name: "Оклейка бронеплёнкой (PPF)", price: "от 25 000 ₽" },
+  ],
+  note: "Точная цена зависит от автомобиля и объёма работ. Менеджер назовёт её до начала работ.",
+  action: { label: "Подобрать исполнителя", path: "/orders", goal: GOALS.pricesOrder },
+} as const satisfies {
+  items: readonly {
+    icon: "droplets" | "spray" | "sparkles" | "film";
+    name: string;
+    price: string;
+  }[];
   action: PlatformAction;
   [key: string]: unknown;
 };

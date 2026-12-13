@@ -8,6 +8,7 @@ import { env } from "./env";
 export const GOALS = {
   headerOrder: "cta_header_order",
   heroOrder: "cta_hero_order",
+  pricesOrder: "cta_prices_order",
   directRequest: "cta_direct_request",
   concierge: "cta_concierge",
   verify: "cta_verify",
@@ -20,9 +21,23 @@ export const GOALS = {
   mobileContact: "cta_mobile_contact",
   phoneClick: "click_phone",
   messengerClick: "click_messenger",
+  /** Общая цель «Нажал кнопку оставить заявку»: дублирует любую из LEAD_GOALS. */
+  lead: "lead_click",
 } as const;
 
 export type GoalId = (typeof GOALS)[keyof typeof GOALS];
+
+/** Кнопки, которые ведут к заявке: вместе со своей целью отправляют `lead_click`. */
+const LEAD_GOALS: ReadonlySet<GoalId> = new Set([
+  GOALS.headerOrder,
+  GOALS.heroOrder,
+  GOALS.pricesOrder,
+  GOALS.mobileOrder,
+  GOALS.directRequest,
+  GOALS.concierge,
+  GOALS.mobileContact,
+  GOALS.finalRegister,
+]);
 
 type YandexMetrika = (counterId: number, method: string, ...args: unknown[]) => void;
 
@@ -37,4 +52,5 @@ export function reachGoal(goal: GoalId): void {
   const id = env.yandexMetrikaId;
   if (id === null || typeof window === "undefined" || typeof window.ym !== "function") return;
   window.ym(id, "reachGoal", goal);
+  if (LEAD_GOALS.has(goal)) window.ym(id, "reachGoal", GOALS.lead);
 }

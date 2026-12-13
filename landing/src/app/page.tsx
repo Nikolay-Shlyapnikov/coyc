@@ -7,6 +7,7 @@ import { Hero } from "./_components/Hero";
 import { HowItWorks } from "./_components/HowItWorks";
 import { MobileBar } from "./_components/MobileBar";
 import { Perks } from "./_components/Perks";
+import { Prices } from "./_components/Prices";
 import { Purchases } from "./_components/Purchases";
 import { WhyUs } from "./_components/WhyUs";
 
@@ -22,6 +23,7 @@ export default function LandingPage() {
       <main id="top">
         <Hero />
         <HowItWorks />
+        <Prices />
         <WhyUs />
         <Perks />
         <DirectRequest />
