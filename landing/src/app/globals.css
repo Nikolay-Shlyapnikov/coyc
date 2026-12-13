@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /* ==========================================================================
-   DESIGN TOKENS — Tailwind v4 @theme
+   DESIGN TOKENS - Tailwind v4 @theme
    Палитра варианта B (графит + жёлтый). Названия токенов как на платформе
    (`--color-primary-500`, `--color-surface`, `--motion-base`, …), поэтому
    классы читаются одинаково: `bg-surface`, `text-primary-500`, `text-muted`.
@@ -70,7 +70,7 @@
 }
 
 @layer components {
-  /* Контейнер страницы — как `.wrap` в демо-макетах. */
+  /* Контейнер страницы - как `.wrap` в демо-макетах. */
   .container-page {
     @apply mx-auto w-full max-w-[1240px] px-4 sm:px-6;
   }

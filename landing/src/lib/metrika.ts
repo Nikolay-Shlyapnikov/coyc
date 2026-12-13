@@ -30,7 +30,7 @@ declare global {
   }
 }
 
-/** Отправляет цель, если счётчик подключён. Без Метрики — тихо ничего не делает. */
+/** Отправляет цель, если счётчик подключён. Без Метрики - тихо ничего не делает. */
 export function reachGoal(goal: GoalId): void {
   const id = env.yandexMetrikaId;
   if (id === null || typeof window === "undefined" || typeof window.ym !== "function") return;

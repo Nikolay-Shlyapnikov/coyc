@@ -16,7 +16,7 @@ import {
 } from "lucide-react";
 
 /**
- * Иконки, на которые ссылается `content.ts` по имени. Набор — lucide-react,
+ * Иконки, на которые ссылается `content.ts` по имени. Набор - lucide-react,
  * как на платформе.
  */
 const icons = {

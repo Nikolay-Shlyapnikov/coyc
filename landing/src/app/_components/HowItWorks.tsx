@@ -5,7 +5,7 @@ import { PlatformLink } from "@/components/PlatformLink";
 import { Badge, Button } from "@/components/ui";
 import { howContent } from "@/lib/content";
 
-/** Блок 2 — консьерж-сервис: два пункта из текста блока и кнопка. */
+/** Блок 2 - консьерж-сервис: два пункта из текста блока и кнопка. */
 export function HowItWorks() {
   const c = howContent;
 

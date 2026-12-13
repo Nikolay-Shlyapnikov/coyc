@@ -4,7 +4,7 @@ import { PlatformLink } from "@/components/PlatformLink";
 import { Badge, Button } from "@/components/ui";
 import { directContent } from "@/lib/content";
 
-/** Блок 7 — прямые заявки: опубликовать запрос и выбрать из откликов. */
+/** Блок 7 - прямые заявки: опубликовать запрос и выбрать из откликов. */
 export function DirectRequest() {
   const c = directContent;
 

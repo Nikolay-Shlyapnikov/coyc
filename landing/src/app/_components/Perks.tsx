@@ -5,7 +5,7 @@ import { PlatformLink } from "@/components/PlatformLink";
 import { Badge } from "@/components/ui";
 import { perksContent } from "@/lib/content";
 
-/** Блоки 3–5 — акции рядом, выгода на выбор, бонусы. Иллюстрация-кошелёк условная. */
+/** Блоки 3-5 - акции рядом, выгода на выбор, бонусы. Иллюстрация-кошелёк без сумм. */
 export function Perks() {
   const c = perksContent;
 
@@ -62,7 +62,7 @@ function Wallet() {
           <span>СОУС</span>
         </div>
         <div className="mt-3 flex items-baseline gap-2">
-          <span className="font-display text-[clamp(40px,5vw,56px)] leading-none font-bold tabular-nums">
+          <span className="font-display text-[clamp(32px,4vw,44px)] leading-none font-bold">
             {w.points}
           </span>
           <span className="font-semibold">{w.pointsLabel}</span>
@@ -73,7 +73,7 @@ function Wallet() {
         {[w.cashback, w.limit].map((item) => (
           <div key={item.label} className="rounded-[14px] bg-surface-muted p-4 text-sm text-muted">
             {item.label}
-            <b className="mt-1 block text-[22px] text-foreground tabular-nums">{item.value}</b>
+            <b className="mt-1 block text-[18px] text-foreground">{item.value}</b>
           </div>
         ))}
       </div>

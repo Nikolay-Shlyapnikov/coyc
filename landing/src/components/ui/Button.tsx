@@ -6,7 +6,7 @@ import { cn } from "@/lib/cn";
 /**
  * Кнопка лендинга. API как у `src/components/ui/Button.tsx` платформы
  * (`variant`, `size`, `rightIcon`, `fullWidth`, `asChild`), но с палитрой B.
- * Для ссылок — `asChild` + `<PlatformLink>` или `<a>`.
+ * Для ссылок - `asChild` + `<PlatformLink>` или `<a>`.
  */
 
 export type ButtonVariant = "primary" | "secondary" | "ghost";
@@ -48,7 +48,7 @@ export interface ButtonClassOptions {
   fullWidth?: boolean | undefined;
 }
 
-/** Классы кнопки — для ссылок, которые выглядят как кнопка. */
+/** Классы кнопки - для ссылок, которые выглядят как кнопка. */
 export const buttonClasses = ({
   variant = "primary",
   size = "md",

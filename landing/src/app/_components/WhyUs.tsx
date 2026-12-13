@@ -5,7 +5,7 @@ import { PlatformLink } from "@/components/PlatformLink";
 import { Badge, Button } from "@/components/ui";
 import { whyContent } from "@/lib/content";
 
-/** Блоки 8–10 — цена и гарантия, верификация, сообщество: три карточки. */
+/** Блоки 8-10 - цена и гарантия, верификация, сообщество: три карточки. */
 export function WhyUs() {
   const c = whyContent;
 

@@ -4,12 +4,12 @@ import { PlatformLink } from "@/components/PlatformLink";
 import { Button } from "@/components/ui";
 import { heroContent } from "@/lib/content";
 
-/** Блок 1 — первый экран: вопрос, обещание, главная кнопка и слоган. */
+/** Блок 1 - первый экран: вопрос, обещание, главная кнопка и слоган. */
 export function Hero() {
   const h = heroContent;
 
   return (
-    <section id="hero" data-section="hero" className="pt-14 pb-16 text-center md:pt-20 md:pb-24">
+    <section id="hero" data-section="hero" className="pt-6 pb-16 text-center md:pt-10 md:pb-24">
       <div className="container-page">
         <span className="inline-flex items-center rounded-full bg-surface px-4 py-2.5 text-[15px] text-subtle">
           {h.brand}

@@ -7,6 +7,7 @@ import { cn } from "@/lib/cn";
 import { headerContent } from "@/lib/content";
 
 import { MobileMenu } from "./MobileMenu";
+import { ScrollTopLink } from "./ScrollTopLink";
 
 export function Header() {
   const { nav, cta } = headerContent;
@@ -14,14 +15,13 @@ export function Header() {
   return (
     <header className="sticky top-0 z-20 border-b border-border bg-background/80 backdrop-blur-[14px]">
       <div className="container-page flex h-[var(--header-h)] items-center gap-5">
-        <a
-          href="#top"
+        <ScrollTopLink
           aria-label="СОУС, наверх"
           className="flex min-h-11 items-center gap-2.5 rounded-[var(--radius-control)] font-display text-[19px] font-bold tracking-[0.02em]"
         >
           <Image src={logo} alt="" width={32} height={32} priority />
           СОУС
-        </a>
+        </ScrollTopLink>
 
         <nav aria-label="Разделы" className="ml-auto hidden gap-0.5 lg:flex">
           {nav.map((item) => (

@@ -5,6 +5,8 @@ import logo from "@/assets/logo.png";
 import { PlatformLink } from "@/components/PlatformLink";
 import { footerContent } from "@/lib/content";
 
+import { ScrollTopLink } from "./ScrollTopLink";
+
 const socialClass =
   "grid size-11 place-items-center rounded-[var(--radius-control)] bg-surface-muted text-sm font-bold text-subtle transition-colors hover:bg-surface-hover hover:text-foreground";
 
@@ -19,13 +21,10 @@ export function Footer() {
       <div className="container-page">
         <div className="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
           <div>
-            <a
-              href="#top"
-              className="flex items-center gap-2.5 font-display text-[19px] font-bold text-foreground"
-            >
+            <ScrollTopLink className="flex items-center gap-2.5 font-display text-[19px] font-bold text-foreground">
               <Image src={logo} alt="" width={32} height={32} />
               СОУС
-            </a>
+            </ScrollTopLink>
             <p className="mt-4 max-w-[360px]">{f.about}</p>
             <div className="mt-5 flex gap-2">
               <a

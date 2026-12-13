@@ -4,7 +4,7 @@ import { Icon } from "@/components/Icon";
 import { PlatformLink } from "@/components/PlatformLink";
 import { closingContent } from "@/lib/content";
 
-/** Блок 11 — итог на жёлтом фоне: четыре пункта, вывод и кнопка регистрации. */
+/** Блок 11 - итог на жёлтом фоне: четыре пункта, вывод и кнопка регистрации. */
 export function ClosingCta() {
   const c = closingContent;
 

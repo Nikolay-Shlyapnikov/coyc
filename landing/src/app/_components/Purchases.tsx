@@ -4,7 +4,7 @@ import { PlatformLink } from "@/components/PlatformLink";
 import { Badge, Button } from "@/components/ui";
 import { purchasesContent } from "@/lib/content";
 
-/** Блок 6 — коллективные закупки (цены в иллюстрации условные). */
+/** Блок 6 - коллективные закупки (в иллюстрации категории товаров без цен). */
 export function Purchases() {
   const c = purchasesContent;
 
@@ -28,12 +28,9 @@ export function Purchases() {
             {c.items.map((item) => (
               <div key={item.name} className="rounded-[16px] bg-surface-muted p-5">
                 <b className="block font-semibold">{item.name}</b>
-                <div className="mt-3 flex items-baseline gap-3 tabular-nums">
-                  <s className="text-muted">{item.oldPrice}</s>
-                  <em className="font-display text-[22px] font-bold text-primary-500 not-italic">
-                    {item.price}
-                  </em>
-                </div>
+                <span className="mt-3 inline-flex rounded-full bg-primary-500/15 px-3 py-1 text-sm font-semibold text-primary-500">
+                  {c.priceTag}
+                </span>
               </div>
             ))}
           </div>
