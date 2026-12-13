@@ -11,9 +11,11 @@ export function Hero() {
   return (
     <section id="hero" data-section="hero" className="pt-3 pb-10 text-center md:pt-10 md:pb-24">
       <div className="container-page">
-        <span className="inline-flex items-center rounded-full border border-primary-500 bg-primary-500/10 px-4 py-2 text-[15px] text-foreground max-sm:text-[14px]">
-          {h.brand}
-        </span>
+        <p className="inline-flex flex-col items-center rounded-[18px] border border-primary-500 bg-primary-500/10 px-5 py-2.5 text-[15px] leading-snug text-foreground max-sm:px-4 max-sm:text-[13px] max-[360px]:px-3 max-[360px]:text-[12px]">
+          {h.brand.map((line) => (
+            <span key={line}>{line}</span>
+          ))}
+        </p>
 
         <h1 className="mx-auto mt-4 max-w-[920px] md:mt-6 text-[clamp(32px,5vw,64px)] leading-[1.04]">
           {h.title}

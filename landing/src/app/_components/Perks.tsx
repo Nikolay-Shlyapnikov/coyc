@@ -43,7 +43,7 @@ export function Perks() {
           ))}
         </div>
 
-        <div className="lg:sticky lg:top-[calc(var(--header-h)+24px)]">
+        <div className="min-w-0 lg:sticky lg:top-[calc(var(--header-h)+24px)]">
           <Wallet />
         </div>
       </div>
@@ -55,17 +55,19 @@ function Wallet() {
   const w = perksContent.wallet;
 
   return (
-    <div aria-hidden="true" className="rounded-[28px] bg-surface p-7 max-sm:p-5">
-      <div className="rounded-[22px] bg-primary-500 p-6 text-on-primary">
+    <div aria-hidden="true" className="rounded-[28px] bg-surface p-7 max-sm:p-4">
+      <div className="rounded-[22px] bg-primary-500 p-6 text-on-primary max-sm:p-5">
         <div className="flex justify-between text-sm font-semibold opacity-75">
           <span>{w.caption}</span>
           <span>СОУС</span>
         </div>
-        <div className="mt-3 flex items-baseline gap-2">
-          <span className="font-display text-[clamp(32px,4vw,44px)] leading-none font-bold">
+        <div className="mt-3 flex items-baseline gap-2 whitespace-nowrap">
+          <span className="font-display text-[clamp(24px,3vw,44px)] max-[360px]:text-[21px] leading-none font-bold">
             {w.points}
           </span>
-          <span className="font-semibold">{w.pointsLabel}</span>
+          <span className="font-semibold max-sm:text-[13px] max-[360px]:text-[12px]">
+            {w.pointsLabel}
+          </span>
         </div>
       </div>
 
