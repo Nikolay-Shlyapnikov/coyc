@@ -1,12 +1,14 @@
 "use client";
 
-import { MessageSquare } from "lucide-react";
+import { MessageSquare, Phone } from "lucide-react";
 import { useEffect, useRef } from "react";
 
 import { PlatformLink } from "@/components/PlatformLink";
+import { TrackedLink } from "@/components/TrackedLink";
 import { buttonClasses } from "@/components/ui";
 import { cn } from "@/lib/cn";
 import { mobileBarContent } from "@/lib/content";
+import { GOALS } from "@/lib/metrika";
 
 /**
  * Нижняя панель на телефоне: появляется, когда первый экран ушёл из вида.
@@ -53,6 +55,14 @@ export function MobileBar() {
       >
         <MessageSquare size={20} aria-hidden="true" />
       </PlatformLink>
+      <TrackedLink
+        goal={GOALS.phoneClick}
+        href={c.phone.href}
+        aria-label={c.phone.label}
+        className={buttonClasses({ variant: "ghost", iconOnly: true })}
+      >
+        <Phone size={20} aria-hidden="true" />
+      </TrackedLink>
     </div>
   );
 }

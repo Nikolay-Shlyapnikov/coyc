@@ -7,7 +7,7 @@ import { type GoalId, reachGoal } from "@/lib/metrika";
 import { withTrackingParams } from "@/lib/utm";
 
 export interface PlatformLinkProps extends Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "href"> {
-  /** Путь на платформе, например `/orders`. */
+  /** Путь на платформе, например `/orders`, или полный адрес `https://…`. */
   path: string;
   /** Цель Метрики, отправляется по клику. */
   goal?: GoalId;
@@ -26,7 +26,10 @@ const getServerSearch = () => "";
  */
 export function PlatformLink({ path, goal, onClick, ref, ...props }: PlatformLinkProps) {
   const search = useSyncExternalStore(noopSubscribe, getSearch, getServerSearch);
-  const href = withTrackingParams(`${env.platformUrl}${path}`, search);
+  const href = withTrackingParams(
+    /^https?:\/\//.test(path) ? path : `${env.platformUrl}${path}`,
+    search,
+  );
 
   return (
     <a

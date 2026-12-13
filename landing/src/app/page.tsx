@@ -12,7 +12,8 @@ import { WhyUs } from "./_components/WhyUs";
 
 /**
  * Лендинг для автовладельцев (реклама в РСЯ).
- * 11 блоков по порядку из технического задания, палитра - вариант B.
+ * 11 блоков из технического задания с правками для рекламы: сначала подбор,
+ * гарантии и проверка исполнителей, потом выгоды, прямые заявки и закупки. Палитра - вариант B.
  */
 export default function LandingPage() {
   return (
@@ -21,10 +22,10 @@ export default function LandingPage() {
       <main id="top">
         <Hero />
         <HowItWorks />
-        <Perks />
-        <Purchases />
-        <DirectRequest />
         <WhyUs />
+        <Perks />
+        <DirectRequest />
+        <Purchases />
         <ClosingCta />
       </main>
       <Footer />

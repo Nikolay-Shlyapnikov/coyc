@@ -27,10 +27,10 @@ src/
 │   ├── layout.tsx            # шрифты, метаданные, Метрика
 │   ├── page.tsx              # порядок блоков
 │   ├── globals.css           # токены (@theme) и базовые стили
-│   └── _components/          # 11 блоков из ТЗ по порядку: Hero (1),
-│                             # HowItWorks (2), Perks (3-5), Purchases (6),
-│                             # DirectRequest (7), WhyUs (8-10),
-│                             # ClosingCta (11); плюс MobileBar
+│   └── _components/          # 11 блоков ТЗ (номера по ТЗ), порядок на
+│                             # странице: Hero (1), HowItWorks (2),
+│                             # WhyUs (8-10), Perks (3-5), DirectRequest (7),
+│                             # Purchases (6), ClosingCta (11); плюс MobileBar
 ├── components/
 │   ├── ui/                   # Button, Accordion, Badge (API как в UI-ките платформы)
 │   ├── layout/               # Header, Footer
@@ -86,7 +86,7 @@ src/
 | `cta_final_register` | Блок 11: «Получить подбор и защиту»                |
 | `cta_mobile_order`   | Нижняя панель на телефоне: «Подобрать исполнителя» |
 | `cta_mobile_contact` | Нижняя панель на телефоне: консьерж                |
-| `click_phone`        | Клик по телефону в подвале                         |
+| `click_phone`        | Клик по телефону: подвал и нижняя панель           |
 | `click_messenger`    | Клик по Telegram, VK или MAX в подвале             |
 
 Если лендинг пишет в счётчик платформы (110335010), в его настройках не
