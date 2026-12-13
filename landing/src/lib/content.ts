@@ -172,7 +172,6 @@ export const perksContent = {
   ],
   /** Иллюстрация-кошелёк: схема без конкретных сумм. */
   wallet: {
-    caption: "Ваш баланс",
     points: "Баллы",
     pointsLabel: "с каждого заказа",
     cashback: { label: "Кешбэк", value: "через СБП" },
