@@ -27,6 +27,8 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
+  metadataBase: new URL(env.siteUrl),
+  alternates: { canonical: "/" },
   title: "«СОУС» - подбор автомоек и детейлинга в Санкт-Петербурге",
   description:
     "Нужны услуги автомойки и детейлинга поблизости? Подберём проверенного исполнителя в Санкт-Петербурге рядом с домом или работой. С понятной ценой и гарантией.",

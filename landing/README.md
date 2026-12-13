@@ -60,6 +60,7 @@ src/
 | -------------------------- | ------------------------------------------------------- |
 | `NEXT_PUBLIC_PLATFORM_URL` | Куда ведут кнопки, по умолчанию `https://coyc.pro`      |
 | `NEXT_PUBLIC_YM_ID`        | Номер счётчика Метрики. Пусто - Метрика не подключается |
+| `NEXT_PUBLIC_SITE_URL`     | Адрес лендинга для canonical, robots.txt и sitemap.xml  |
 | `NEXT_PUBLIC_NOINDEX`      | `1` - запрет индексации (тестовый домен)                |
 | `NEXT_PUBLIC_BASE_PATH`    | Только для размещения в подпапке                        |
 
@@ -98,9 +99,29 @@ src/
 
 ## Размещение
 
-`npm run build` создаёт папку `out/` с готовыми HTML, CSS и JS. Её содержимое
-загружается в корень сайта на хостинге (например `public_html` на Рег.ру).
-Node.js на хостинге не нужен.
+`npm run build` создаёт папку `out/` с готовыми HTML, CSS и JS, а также
+`robots.txt` и `sitemap.xml`. Node.js на хостинге не нужен.
+
+Боевой адрес: https://autoclan.pro (виртуальный хостинг Рег.ру, nginx отдаёт
+статику). Корень сайта на сервере: `~/www/autoclan.pro`. Сборка для него:
+
+```sh
+NEXT_PUBLIC_YM_ID=110335010 NEXT_PUBLIC_SITE_URL=https://autoclan.pro npm run build
+```
+
+Заливка: новая версия распаковывается в `~/deploy/new`, затем папка сайта
+подменяется переименованием, прошлая версия остаётся в `~/deploy/prev`:
+
+```sh
+cd out && tar -czf - . | ssh -i ~/.ssh/sous_deploy u3151637@31.31.197.37 \
+  'rm -rf ~/deploy/new && mkdir -p ~/deploy/new && tar -xzf - -C ~/deploy/new &&
+   rm -rf ~/deploy/prev && mv ~/www/autoclan.pro ~/deploy/prev &&
+   mv ~/deploy/new ~/www/autoclan.pro'
+```
+
+Откат: `mv ~/www/autoclan.pro ~/deploy/new && mv ~/deploy/prev ~/www/autoclan.pro`.
+Страница, которая была на autoclan.pro до лендинга, лежит в
+`~/backup/autoclan.pro-20261213-1642.tar.gz`.
 
 Отличие от платформы: там `output: "standalone"` и Docker, здесь
 `output: "export"`, потому что у лендинга нет серверной логики.
