@@ -57,16 +57,14 @@ function Wallet() {
   return (
     <div aria-hidden="true" className="rounded-[28px] bg-surface p-7 max-sm:p-4">
       <div className="rounded-[22px] bg-primary-500 p-6 text-on-primary max-sm:p-5">
-        <div className="flex items-start justify-between gap-4">
-          <div>
-            <span className="block font-display text-[clamp(32px,4vw,48px)] leading-none font-bold">
-              {w.points}
-            </span>
-            <span className="mt-2 block text-[17px] font-semibold max-sm:text-[15px]">
-              {w.pointsLabel}
-            </span>
-          </div>
-          <span className="text-sm font-semibold opacity-75">СОУС</span>
+        <div className="relative font-display font-bold">
+          <span className="absolute top-0 right-0 font-sans text-sm font-semibold opacity-75">
+            СОУС
+          </span>
+          <span className="block text-[clamp(32px,4vw,48px)] leading-none">{w.points}</span>
+          <span className="mt-2 block text-[19px] leading-tight whitespace-nowrap max-sm:text-[16px] max-[360px]:text-[15px]">
+            {w.pointsLabel}
+          </span>
         </div>
       </div>
 
