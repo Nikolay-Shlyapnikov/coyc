@@ -68,7 +68,9 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="mb-3 text-[15px] font-semibold text-foreground">{f.platformTitle}</h4>
+            <h2 className="mb-3 font-sans text-[15px] leading-normal font-semibold tracking-normal text-foreground">
+              {f.platformTitle}
+            </h2>
             {f.platformLinks.map((link) => (
               <PlatformLink key={link.path} path={link.path} className={linkClass}>
                 {link.label}
@@ -77,7 +79,9 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="mb-3 text-[15px] font-semibold text-foreground">{f.contactsTitle}</h4>
+            <h2 className="mb-3 font-sans text-[15px] leading-normal font-semibold tracking-normal text-foreground">
+              {f.contactsTitle}
+            </h2>
             <TrackedLink
               goal={GOALS.phoneClick}
               href={f.phone.href}
